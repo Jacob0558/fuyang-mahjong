@@ -1,0 +1,16 @@
+node_modules/
+play.html
+project.private.config.json
+*.log
+*.pem
+*.key
+*.pfx
+*.crt
+*.exe
+.env*
+.DS_Store
+runtime/
+server/.*
+cloud/.access
+coverage/
+*.zip

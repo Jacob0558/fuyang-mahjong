@@ -1,0 +1,4 @@
+{
+  "pages":["pages/game/index"],
+  "window":{"navigationStyle":"custom","navigationBarTitleText":"阜阳麻将","pageOrientation":"landscape","backgroundColor":"#073b37","navigationBarTextStyle":"white"}
+}

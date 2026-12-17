@@ -1,0 +1,29 @@
+{
+  "name": "fuyang-mahjong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "阜阳麻将 · 好友联机与人机练习",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jacob0558/fuyang-mahjong.git"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "prestart": "node build.js",
+    "start": "node server/index.js",
+    "pretest": "node build.js",
+    "test": "node --test --test-isolation=none",
+    "hongkong": "node build.js && node server/hongkong.js"
+  },
+  "optionalDependencies": {
+    "acme-client": "5.4.0",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "pngjs": "7.0.0"
+  }
+}

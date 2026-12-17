@@ -1,0 +1,50 @@
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;overflow:hidden;background:#032626;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+#insets{position:absolute;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+canvas{position:absolute;display:block;touch-action:none;cursor:pointer;user-select:none;-webkit-user-select:none;transform-origin:0 0}
+[hidden]{display:none!important}
+#overlay{position:absolute;display:flex;align-items:center;justify-content:flex-end;background:rgba(0,20,20,.52);z-index:5;color:#fff6db;font:16px/1.4 system-ui,sans-serif}
+#panel{background:linear-gradient(155deg,#124f49,#072e30 80%);border:1px solid #ac995f;border-radius:18px;display:flex;flex-direction:column;overflow:hidden;width:390px;max-width:100%;height:100%;max-height:540px;box-shadow:0 10px 36px #021c1c80}
+#overlay.rename{justify-content:center}
+.rename #panel{height:auto}
+#overlay header,#composer{display:flex;align-items:center;flex:none;padding:9px 12px}
+#overlay header{border-bottom:1px solid #73a9984a}
+#heading{font-size:18px;color:#ffda8b;white-space:nowrap}
+#turn{font-size:13px;margin-left:8px;color:#fed28a;flex:1}
+#overlay button{appearance:none;-webkit-appearance:none;background:transparent;border:0;cursor:pointer;color:inherit;font:inherit;min-height:36px;touch-action:manipulation;white-space:nowrap}
+#overlay button:active{opacity:.7}
+#overlay #editName{font-size:14px;padding:0 9px;color:#f7dfa9}
+#overlay #back{background:#28665b;border-radius:10px;font-size:14px;padding:0 12px}
+#messages{padding:8px 13px;flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#messages:empty:before{content:'还没有消息，打个招呼吧';color:#b4d4ca;font-size:14px;display:block;text-align:center;margin-top:12px}
+.line{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:10px}
+.line.mine{align-items:flex-end}
+.line small{font-size:13px;color:#c3dad2;margin:1px 2px 4px}
+.line p{max-width:90%;background:#22675d;border-radius:3px 13px 13px 13px;padding:7px 11px;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;unicode-bidi:plaintext}
+.line.mine p{background:#ffe1a2;color:#402711;border-radius:13px 3px 13px 13px}
+#emoji{display:flex;padding:0 8px;justify-content:space-between;border-top:1px solid #73a9984a}
+#emoji button{flex:1;font-size:21px;padding:3px}
+#composer{padding:6px 10px 10px}
+#draft{flex:1;min-width:0;width:0;height:42px;border-radius:11px;border:1px solid #5a9085;background:#052a2b;color:white;padding:0 10px;font:16px system-ui,sans-serif;outline:none;user-select:text;-webkit-user-select:text}
+#draft:focus{border-color:#f7d38c}
+#draft::placeholder{color:#a3bdb6}
+#overlay #submitMsg{border-radius:11px;height:42px;background:linear-gradient(#ffe6a9,#f4b851);font-weight:600;color:#4b2c0f;padding:0 17px;margin-left:8px}
+#issue{color:#ffce98;margin:4px 12px;font-size:14px}
+#issue:empty{display:none}
+#overlay.short #emoji{display:none}
+#overlay.short header,#overlay.short #composer{padding:2px 8px}
+#overlay.short #draft,#overlay.short #submitMsg{height:36px}
+#overlay.short #messages{padding:0 10px}
+#overlay.narrow{justify-content:center}
+#overlay.narrow #panel{max-height:none}
+</style>
+<div id="insets"></div>
+<div id="overlay" hidden>
+<section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading">
+<header><strong id="heading"></strong><span id="turn"></span><button id="editName">改昵称</button><button id="back">收起</button></header>
+<div id="messages" role="log" aria-live="polite"></div>
+<div id="emoji"></div>
+<div id="issue" role="status"></div>
+<form id="composer"><input id="draft" aria-label="输入内容" autocomplete="off" enterkeyhint="send"><button id="submitMsg" type="submit">发送</button></form>
+</section></div>

@@ -1,0 +1,29 @@
+serverAddr = "{{ .Envs.FY_HK_HOST }}.afrp.net"
+serverPort = 7000
+user = "{{ .Envs.FY_HK_ID }}"
+loginFailExit = true
+transport.dialServerTimeout = 40
+transport.dialServerKeepalive = 12
+transport.tcpMuxKeepaliveInterval = 25
+transport.poolCount = 2
+transport.tls.enable = true
+auth.method = "oidc"
+auth.oidc.clientID = "{{ .Envs.FY_HK_ID }}"
+auth.oidc.clientSecret = "{{ .Envs.FY_HK_SECRET }}"
+auth.oidc.tokenEndpointURL = "https://oidc.afrp.net/oidc/token.php"
+auth.oidc.audience = "afrp.net"
+auth.oidc.scope = "afrp"
+
+[[proxies]]
+name = "{{ .Envs.FY_HK_LABEL }}-cert"
+type = "http"
+localIP = "127.0.0.1"
+localPort = 8798
+subdomain = "{{ .Envs.FY_HK_LABEL }}"
+
+[[proxies]]
+name = "{{ .Envs.FY_HK_LABEL }}-table"
+type = "https"
+localIP = "127.0.0.1"
+localPort = 8799
+subdomain = "{{ .Envs.FY_HK_LABEL }}"

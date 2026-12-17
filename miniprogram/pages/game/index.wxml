@@ -1,0 +1,23 @@
+<canvas type="2d" id="board" bindtouchend="onTap" />
+<view wx:if="{{mode}}" class="shade">
+  <view class="dialog {{mode}}">
+    <view class="bar">
+      <text>{{mode==='chat'?'牌桌聊天':'我的昵称'}}　{{turn}}</text>
+      <text wx:if="{{mode==='chat'}}" bindtap="rename">改昵称</text>
+      <text bindtap="hideDialog">收起</text>
+    </view>
+    <scroll-view wx:if="{{mode==='chat'}}" scroll-y scroll-into-view="{{anchor}}" class="log">
+      <view wx:if="{{!items.length}}" class="empty">还没有消息，打个招呼吧</view>
+      <view wx:for="{{items}}" wx:key="id" id="msg{{item.id}}" class="line {{item.mine?'mine':''}}">
+        <view>{{item.wind}}家 · {{item.name}}{{item.mine?'（我）':''}}</view>
+        <text selectable>{{item.text}}</text>
+      </view>
+    </scroll-view>
+    <view class="icons" wx:if="{{mode==='chat'}}"><text wx:for="{{icons}}" wx:key="*this" data-symbol="{{item}}" bindtap="emoji">{{item}}</text></view>
+    <view wx:if="{{issue}}" class="err">{{issue}}</view>
+    <view class="form">
+      <input value="{{draft}}" maxlength="{{mode==='chat'?600:80}}" placeholder="{{mode==='chat'?'说点什么…':'输入昵称，最多 8 个字'}}" bindinput="textInput" bindconfirm="postText" cursor-spacing="10" confirm-type="send" />
+      <text bindtap="postText">{{posting?'稍候':mode==='chat'?'发送':'保存'}}</text>
+    </view>
+  </view>
+</view>
