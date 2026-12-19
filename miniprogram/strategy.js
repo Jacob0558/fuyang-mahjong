@@ -1,57 +1,84 @@
 // 只接收本家视图。权重可在离线对局中校准，实际出牌不使用牌墙或其他人的手牌。
-const weights={reserve:90,change:3,defense:10,call:0,keep:2,pair:2,quality:1}
+const weights={reserve:90,change:3,defense:10,call:0,keep:2,pair:2.5,quality:.4,
+  cap:95,scale:1,future:18,look:.65,setup:4,release:1,safeOnly:true}
 const power=Array.from({length:9},(_,i)=>5**i)
-const plans=new Map()
-
-// 每门牌用五进制记录各牌数量。分别尝试顺子、刻子、将、搭子和孤张。
-// 对同样的面子数和将数，只保留搭子最多的拆法。
-function split(code,honors){
-  const key=code*2+Number(honors)
-  if(plans.has(key))return plans.get(key)
-  let result=[]
-  if(!code)result=[[0,0,0]]
-  else{
-    const n=code%5
-    if(!n)result=split(code/5,honors)
-    else{
-      const best=new Map()
-      function use(cost,m,p,t){
-        for(const [sets,pair,part] of split(code-cost,honors)){
-          if(pair+p>1)continue
-          const id=(sets+m)*2+pair+p
-          best.set(id,Math.max(best.get(id)||0,part+t))
-        }
-      }
-      use(1,0,0,0)
-      if(n>=2){use(2,0,1,0);use(2,0,0,1)}
-      if(n>=3)use(3,1,0,0)
-      if(!honors){
-        const near=Math.floor(code/5)%5,gap=Math.floor(code/25)%5
-        if(near)use(6,0,0,1)
-        if(gap)use(26,0,0,1)
-        if(near&&gap)use(31,1,0,0)
-      }
-      for(const [id,t] of best)result.push([id>>1,id%2,t])
-      result=result.filter(([m,p,t])=>!result.some(([a,b,c])=>
-        b===p&&a>m&&a+c>=m+t))
+// 每个花色的五进制牌型只拆一次。字牌单独缓存，不能组顺子。
+// 对每种面子数 m 和将数 p 只保留最大的搭子数 t。相同的拆牌结果共用编号。
+const suitIds=new Uint8Array(5**9),honorIds=new Uint8Array(5**7)
+const signatures=new Map(),options=[null]
+const joins=new Uint8Array(256*256),answers=new Int8Array(256*5)
+function add(best,m,p,t){
+  if(m>4||p>1)return
+  const j=m*2+p
+  if(t>best[j])best[j]=Math.min(4-m,t)
+}
+function intern(best){
+  // 同将数下，面子更多且 2*m+t 不小的拆法，在接入任何其他花色后都不会更差。
+  let key=0
+  for(let p=0;p<=1;p++){
+    let top=-1
+    for(let m=4;m>=0;m--){
+      const i=m*2+p,t=best[i]
+      if(t<0)continue
+      if(2*m+t<=top)best[i]=-1
+      else{top=2*m+t;key|=(t+1)<<(3*i)}
     }
   }
-  if(plans.size>=12000)plans.clear()
-  plans.set(key,result)
-  return result
+  let id=signatures.get(key)
+  if(id)return id
+  id=options.length
+  if(id>255)throw Error('向听状态溢出')
+  signatures.set(key,id)
+  const states=[]
+  for(let i=0;i<10;i++)if(best[i]>=0)states.push([i>>1,i&1,best[i]])
+  options.push(states)
+  for(let open=0;open<=4;open++){
+    let d=8
+    for(const [m,p,t] of states)d=Math.min(d,8-2*(open+m)-p-Math.min(4-open-m,t))
+    answers[id*5+open]=d
+  }
+  return id
+}
+suitIds[0]=honorIds[0]=intern([0,-1,-1,-1,-1,-1,-1,-1,-1,-1])
+function suit(code,table){
+  if(table[code])return table[code]
+  const n=code%5
+  if(!n)return table[code]=suit(code/5,table)
+  const best=[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1]
+  function choose(cost,m,p,t){
+    const a=options[suit(code-cost,table)]
+    for(let i=0;i<a.length;i++){
+      const x=a[i]
+      add(best,x[0]+m,x[1]+p,x[2]+t)
+    }
+  }
+  choose(1,0,0,0)
+  if(n>=2){choose(2,0,1,0);choose(2,0,0,1)}
+  if(n>=3)choose(3,1,0,0)
+  if(table===suitIds){
+    const near=Math.floor(code/5)%5,gap=Math.floor(code/25)%5
+    if(near)choose(6,0,0,1)
+    if(gap)choose(26,0,0,1)
+    if(near&&gap)choose(31,1,0,0)
+  }
+  return table[code]=intern(best)
+}
+function join(a,b){
+  const idx=(a<<8)+b
+  if(joins[idx])return joins[idx]
+  const best=[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1]
+  for(const [am,ap,at] of options[a])for(const [bm,bp,bt] of options[b])
+    add(best,am+bm,ap+bp,at+bt)
+  return joins[idx]=joins[(b<<8)+a]=intern(best)
 }
 function distance(suits,open){
-  let min=8
-  const groups=suits.map((n,i)=>split(n,i===3))
-  function visit(i,m,p,t){
-    if(i===4){
-      min=Math.min(min,8-2*m-p-Math.min(4-m,t))
-      return
-    }
-    for(const [a,b,c] of groups[i])if(p+b<=1)visit(i+1,m+a,p+b,t+c)
-  }
-  visit(0,open,0,0)
-  return min
+  const a=suitIds[suits[0]]||suit(suits[0],suitIds)
+  const b=suitIds[suits[1]]||suit(suits[1],suitIds)
+  const c=suitIds[suits[2]]||suit(suits[2],suitIds)
+  const d=honorIds[suits[3]]||suit(suits[3],honorIds)
+  const ab=joins[(a<<8)+b]||join(a,b)
+  const cd=joins[(c<<8)+d]||join(c,d)
+  return answers[(joins[(ab<<8)+cd]||join(ab,cd))*5+open]
 }
 function encode(hand){
   const suits=[0,0,0,0]
@@ -135,46 +162,117 @@ function createStrategy({complete,normal,visible}){
     const direct=winning.find(k=>k.kind==='暗杠')||winning.find(safe)||winning[0]
     if(win&&(!direct||!safe(direct)))return win
     if(direct)return direct
+    // 只供对照实验，模拟一有杠就开。
+    if(w.eager&&kong.length)return kong[0]
     const claimed=pong&&minus(hand,pong.tile,2)
     const opened=pong&&melds.concat(pong)
     if(pong&&reserves(claimed,opened).some(k=>flower(claimed,opened.length,k,tail)))return pong
 
-    const unseen=Array.from({length:34},(_,t)=>visible(g,t).remaining)
+    // 每个决策只统计一次本家手牌和四家已经亮出的牌。
+    const unseen=Array(34).fill(4)
+    unseen[tail]--
+    for(const t of hand)unseen[t]--
     const rivers=new Set()
     let exposed=0
     for(const [s,q] of g.players.entries()){
-      for(const t of q.river)rivers.add(t)
-      if(s!==me)exposed+=q.melds.filter(m=>m.kind==='碰').length
+      for(const t of q.river){unseen[t]--;rivers.add(t)}
+      for(const m of q.melds){
+        if(m.kind==='暗杠'&&s!==me)continue
+        unseen[m.tile]-=m.kind==='碰'?3:4
+        if(s!==me&&m.kind==='碰')exposed++
+      }
     }
-    const cache=new Map()
+    for(let i=0;i<34;i++)if(unseen[i]<0)unseen[i]=0
     // 普通自摸只算四至九的数牌。
+    // 一向听时，先摸 t 再打 x，最后能自摸的 u 也一定属于原手的进张。
+    // 同一个 t 只能打一张 x，按最佳听口计数。碰牌要先固定刻子。
+    function twoDraw(cards,open,suits,moves){
+      let total=0
+      const drops=Array.from(new Set(cards))
+      for(const t of moves){
+        const i=Math.floor(t/9),v=power[t%9]
+        const canPong=cards.filter(x=>x===t).length===2
+        let best=0,pongBest=0
+        suits[i]+=v
+        for(const x of drops){
+          if(x===t)continue
+          const j=Math.floor(x/9),cost=power[x%9]
+          suits[j]-=cost
+          let live=0,ponged=0
+          if(distance(suits,open)===0)for(const u of moves){
+            if(!normal(u))continue
+            const n=unseen[u]-Number(t===u)
+            if(n<=0)continue
+            const k=Math.floor(u/9),val=power[u%9]
+            suits[k]+=val
+            if(distance(suits,open)<0){
+              live+=n
+              if(canPong){
+                suits[i]-=3*v
+                if(distance(suits,open+1)<0)ponged+=n
+                suits[i]+=3*v
+              }
+            }
+            suits[k]-=val
+          }
+          best=Math.max(best,live)
+          pongBest=Math.max(pongBest,ponged)
+          suits[j]+=cost
+        }
+        suits[i]-=v
+        total+=unseen[t]*(best+w.pair*pongBest)
+      }
+      return total
+    }
     function value(cards,open){
       const suits=encode(cards)
-      const key=suits.join('.')+'/'+open
-      if(cache.has(key))return cache.get(key)
       const d=distance(suits,open)
-      let outs=0
+      const moves=d===1&&w.look?[]:null
+      let outs=0,high=0
       for(let t=0;t<34;t++){
         if(!unseen[t]||(!d&&!normal(t)))continue
         const i=Math.floor(t/9),v=power[t%9]
         suits[i]+=v
         if(distance(suits,open)<d){
-          let factor=d&&!normal(t) ? .55 : 1
-          if(d&&w.pair&&cards.filter(x=>x===t).length===2)factor+=w.pair
+          if(moves)moves.push(t)
+          let factor=d&&!normal(t) ? (w.low==null ? .55 : w.low) : 1
+          if(normal(t))high+=unseen[t]
+          if(d&&w.pair&&cards.filter(x=>x===t).length===2)
+            factor+=w.pair+(normal(t)?0:w.pongLow||0)
           outs+=unseen[t]*factor
         }
         suits[i]-=v
       }
-      const score=outs===0?-(d+1)*100-12:-d*100+Math.min(65,outs*(d?1.6:7))
+      let score=outs===0?-(d+1)*100-12:-d*100+Math.min(w.cap||65,outs*(d?(w.scale||1.6):7))
+      if(d===1&&w.endWait)score+=high?Math.min(high,12)*w.endWait:-10*w.endWait
+      if(d>0&&w.smooth)score=-d*100+(outs?95*outs/(w.smooth+outs):-112)
+      if(moves){
+        const path=twoDraw(cards,open,suits,moves)
+        const projected=path?-100+90*path/(100+path):-180
+        score+=(projected-score)*w.look
+      }
       const result={score,d,outs}
-      cache.set(key,result)
       return result
     }
     // 分别算正常手牌和「留着这次杠，等摸齐再拿杠后」的虚拟手牌。
     function assess(cards,groups){
       const regular=value(cards,groups.length)
       let score=regular.score
-      const plan=left>1?flowerPlan(cards,groups,tail,unseen,normal):null
+      // 暗刻可以等别人打第四张，已碰牌可以等自摸第四张，再取杠后胡。
+      if(w.future&&regular.d===0&&complete(cards.concat(tail),groups.length)){
+        let chances=0
+        for(const m of groups)if(m.kind==='碰')chances+=unseen[m.tile]
+        for(const t of new Set(cards))if(unseen[t]&&cards.filter(x=>x===t).length===3&&
+          complete(minus(cards,t,3).concat(tail),groups.length+1))chances+=unseen[t]*3
+        if(chances)score=Math.max(score,Math.min(65,chances*w.future+regular.outs*7))
+      }
+      if(w.setup&&regular.d>0&&distance(encode(cards.concat(tail)),groups.length)<regular.d){
+        let chances=0
+        for(const m of groups)if(m.kind==='碰')chances+=unseen[m.tile]
+        for(const t of new Set(cards))if(unseen[t]&&cards.filter(x=>x===t).length===3)chances+=2
+        score+=Math.min(chances,3)*w.setup
+      }
+      const plan=left>1&&reserves(cards,groups).length?flowerPlan(cards,groups,tail,unseen,normal):null
       if(plan&&plan.routes.length){
         for(const r of plan.routes){
           if(!r.outs)continue
@@ -190,7 +288,7 @@ function createStrategy({complete,normal,visible}){
         score+=12+Math.min(0,regular.score-score)*.08
         if(plan.live)score+=100+plan.payout*2
       }
-      if(unseen[tail]&&cards.filter(t=>t===tail).length===2)score+=60
+      if(unseen[tail]&&cards.filter(t=>t===tail).length===2)score+=w.zha==null?60:w.zha
       return {score,regular,plan}
     }
     function chooseDiscard(cards,groups){
@@ -209,20 +307,26 @@ function createStrategy({complete,normal,visible}){
         const model=w.dualModel||dualModel
         const learned=dual?f.features.reduce((sum,x,i)=>sum+x*model[i],0):0
         // 双杠时允许打掉一个第四张，给另一条路线腾位置。
-        const cost=breaksKong?(dual?(f.depth<=1?0:25):w.reserve+50):0
+        const cost=breaksKong?(held.size>=2?(f&&f.depth<=1?0:25):w.reserve+50):0
         let shape=0
         if(w.quality&&plan.regular.d>0){
           // 同向听时保留两头都可普通自摸的搭子。
           for(const x of new Set(next))if(normal(x)&&x%9>=4&&x%9<=6&&next.includes(x+1))
             shape+=(unseen[x-1]+unseen[x+2])*w.quality
         }
+        if(w.isolate&&plan.regular.d>0&&normal(t))shape-=w.isolate
         const score=plan.score-danger-cost+learned*6+shape
         if(!choice||score>choice.score)choice={...plan,score,tile:t}
       }
       return {...choice,depth}
     }
-    // 中盘换杠后。保留有活听的杠开路线、扎杠对子及能帮助本家的杠后。
+    // 单杠试遍弃牌都无活听时，优先兑现没有抢杠风险的杠。
+    // 其余情形沿用中盘换杠后的限制。双杠和有活听的路线继续留。
     function changeTail(plan){
+      if(w.release&&kong.length===1&&plan.depth>=w.release){
+        const k=kong[0]
+        if((!w.kind||k.kind===w.kind)&&(!w.safeOnly||safe(k)))return k
+      }
       if(!kong.length||left>55||left<20||hand.includes(tail))return
       const last=g.events[g.events.length-1]
       if(last&&last.seat===me&&['暗杠','明杠','补杠'].includes(last.kind))return
@@ -245,6 +349,7 @@ function createStrategy({complete,normal,visible}){
       if(kong.length){
         const change=changeTail(after)
         if(change)return change
+        if(w.skip&&after.score+w.skip<before.score)return pass
         if(before.regular.d===0&&before.regular.outs>0&&after.score<before.score)return pass
         return pong
       }

@@ -1,0 +1,1012 @@
+[
+  {
+    "variant": {
+      "pair": 0
+    },
+    "name": "s1",
+    "start": 1000000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "pair": 4
+    },
+    "name": "s2",
+    "start": 1010000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "pair": 7
+    },
+    "name": "s3",
+    "start": 1020000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "low": 1.3
+    },
+    "name": "s4",
+    "start": 1030000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "quality": 3
+    },
+    "name": "s5",
+    "start": 1040000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "cap": 88
+    },
+    "name": "s6",
+    "start": 1050000,
+    "games": 10000
+  },
+  {
+    "variant": {
+      "pair": 3
+    },
+    "name": "t1",
+    "start": 1100000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "pair": 4
+    },
+    "name": "t2",
+    "start": 1110000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "low": 0.15
+    },
+    "name": "t3",
+    "start": 1120000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "quality": 0
+    },
+    "name": "t4",
+    "start": 1130000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "zha": 0
+    },
+    "name": "t5",
+    "start": 1140000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "zha": 130
+    },
+    "name": "t6",
+    "start": 1150000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "defense": 0
+    },
+    "name": "t7",
+    "start": 1160000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "defense": 25
+    },
+    "name": "t8",
+    "start": 1170000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "call": -8
+    },
+    "name": "t9",
+    "start": 1180000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "call": 10
+    },
+    "name": "t10",
+    "start": 1190000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "future": 18
+    },
+    "name": "t11",
+    "start": 1200000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "skip": 1
+    },
+    "name": "t12",
+    "start": 1210000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "cap": 95
+    },
+    "name": "u1",
+    "start": 1300000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1
+    },
+    "name": "u2",
+    "start": 1310000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "cap": 98,
+      "low": 0.15
+    },
+    "name": "u3",
+    "start": 1320000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "low": 0
+    },
+    "name": "u4",
+    "start": 1330000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "low": 0.25,
+      "pongLow": 1
+    },
+    "name": "u5",
+    "start": 1340000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "low": 0.2,
+      "pongLow": -1
+    },
+    "name": "u6",
+    "start": 1350000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "smooth": 24
+    },
+    "name": "u7",
+    "start": 1360000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "smooth": 40,
+      "quality": 0
+    },
+    "name": "u8",
+    "start": 1370000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "smooth": 40,
+      "low": 0.2,
+      "quality": 0
+    },
+    "name": "u9",
+    "start": 1380000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "endWait": 1
+    },
+    "name": "u10",
+    "start": 1390000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "endWait": 2,
+      "low": 1
+    },
+    "name": "u11",
+    "start": 1400000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "endWait": 1,
+      "low": 0.2,
+      "cap": 95
+    },
+    "name": "u12",
+    "start": 1410000,
+    "games": 14000
+  },
+  {
+    "variant": {
+      "look": 0.65
+    },
+    "name": "v1",
+    "start": 1500000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "look": 1
+    },
+    "name": "v2",
+    "start": 1510000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "smooth": 40,
+      "quality": 0,
+      "future": 18
+    },
+    "name": "v3",
+    "start": 1520000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18
+    },
+    "name": "v4",
+    "start": 1530000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "smooth": 40,
+      "quality": 0,
+      "future": 18,
+      "look": 1
+    },
+    "name": "v5",
+    "start": 1540000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "smooth": 40,
+      "quality": 1,
+      "future": 18,
+      "look": 0.65
+    },
+    "name": "v6",
+    "start": 1550000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "name": "v7",
+    "start": 1560000,
+    "games": 12000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 10,
+      "look": 0.65,
+      "low": 0.3
+    },
+    "name": "v8",
+    "start": 1570000,
+    "games": 12000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65
+    },
+    "name": "w1",
+    "start": 1700000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0
+    },
+    "name": "w2",
+    "start": 1710000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "pair": 3
+    },
+    "name": "w3",
+    "start": 1720000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "pair": 1
+    },
+    "name": "w4",
+    "start": 1730000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "quality": 0
+    },
+    "name": "w5",
+    "start": 1740000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "setup": 4
+    },
+    "name": "w6",
+    "start": 1750000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "setup": 10
+    },
+    "name": "w7",
+    "start": 1760000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "isolate": 2
+    },
+    "name": "w8",
+    "start": 1770000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "isolate": 5
+    },
+    "name": "w9",
+    "start": 1780000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "low": 0.2
+    },
+    "name": "w10",
+    "start": 1790000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 35,
+      "look": 1
+    },
+    "name": "w11",
+    "start": 1800000,
+    "games": 11000
+  },
+  {
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1,
+      "call": 3
+    },
+    "name": "w12",
+    "start": 1810000,
+    "games": 11000
+  },
+  {
+    "name": "x1",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0,
+      "setup": 4
+    },
+    "start": 2000000,
+    "games": 20000
+  },
+  {
+    "name": "x2",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0,
+      "setup": 6,
+      "pair": 3
+    },
+    "start": 2020000,
+    "games": 20000
+  },
+  {
+    "name": "x3",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0,
+      "quality": 0,
+      "setup": 4
+    },
+    "start": 2040000,
+    "games": 20000
+  },
+  {
+    "name": "x4",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0,
+      "setup": 6,
+      "smooth": 40
+    },
+    "start": 2060000,
+    "games": 20000
+  },
+  {
+    "name": "x5",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0,
+      "setup": 4,
+      "low": 0.2
+    },
+    "start": 2080000,
+    "games": 20000
+  },
+  {
+    "name": "x6",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 1
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 2100000,
+    "games": 20000
+  },
+  {
+    "name": "eager",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "eager": true
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3000000,
+    "games": 30000
+  },
+  {
+    "name": "fourth",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 0,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 0,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3025000,
+    "games": 30000
+  },
+  {
+    "name": "look",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3050000,
+    "games": 30000
+  },
+  {
+    "name": "width",
+    "control": {
+      "cap": 65,
+      "scale": 1.6,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3075000,
+    "games": 30000
+  },
+  {
+    "name": "pairs",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 0
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3100000,
+    "games": 30000
+  },
+  {
+    "name": "overpairs",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 7
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "start": 3125000,
+    "games": 30000
+  },
+  {
+    "name": "y1",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "kind": "暗杠"
+    },
+    "start": 3500000,
+    "games": 20000
+  },
+  {
+    "name": "y2",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "safeOnly": true
+    },
+    "start": 3520000,
+    "games": 20000
+  },
+  {
+    "name": "y3",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1
+    },
+    "start": 3540000,
+    "games": 20000
+  },
+  {
+    "name": "y4",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 2,
+      "safeOnly": true
+    },
+    "start": 3560000,
+    "games": 20000
+  },
+  {
+    "name": "y5",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 2
+    },
+    "start": 3580000,
+    "games": 20000
+  },
+  {
+    "name": "y6",
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5
+    },
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "kind": "补杠"
+    },
+    "start": 3600000,
+    "games": 20000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "safeOnly": true
+    },
+    "name": "paired",
+    "games": 100000,
+    "start": 5000000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "safeOnly": true
+    },
+    "name": "solo",
+    "games": 100000,
+    "solo": true,
+    "start": 6000000
+  },
+  {
+    "variant": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "safeOnly": true
+    },
+    "control": {
+      "cap": 95,
+      "scale": 1,
+      "future": 18,
+      "look": 0.65,
+      "quality": 0.4,
+      "setup": 4,
+      "pair": 2.5,
+      "release": 1,
+      "safeOnly": true,
+      "eager": true
+    },
+    "name": "vsEager",
+    "games": 40000,
+    "start": 7000000
+  }
+]

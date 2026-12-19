@@ -2,6 +2,7 @@ const test=require('node:test')
 const A=require('node:assert/strict')
 const G=require('../miniprogram/game')
 const {flowerPlan,weights,dualModel}=require('../miniprogram/strategy')
+const {baseline}=require('../tools/league')
 function fixture(hand,tail=4,left=65){
   const g=G.start(null,()=>.4)
   for(const p of g.players)p.hand=[]
@@ -80,12 +81,13 @@ function pressure(g){
   for(const i of [1,2,3])g.players[i].melds.push({kind:'碰',tile:28+i,from:0})
   return g
 }
-test('中盘拿不到白板，三家已碰时可主动换杠后，早盘和残局仍保留',()=>{
+test('白板无法成听时单暗杠不再局限于中盘，旧版对照只在中盘换',()=>{
   for(const left of [70,36,10]){
     const g=pressure(fixture([28,28,28,28,2,6,9,15,18,23,27],33,left))
-    A.equal(predict(g).kind,left===36?'暗杠':'出牌')
+    A.equal(G.decide(G.view(g,0),baseline).kind,left===36?'暗杠':'出牌')
+    A.equal(predict(g).kind,'暗杠')
     G.bot(g)
-    A.equal(g.tail,left===36?9:33)
+    A.equal(g.tail,(left-1)%26)
   }
 })
 test('中盘若能靠现有杠后做牌，同样的碰牌压力下不轻易换掉',()=>{
@@ -112,12 +114,13 @@ test('只用本家视图判断，改变墙底和对手的暗牌不能改变动�
   g.players[2].hand=[33,33,8,8,2,3,4,17,18,19]
   A.deepEqual(predict(g),a)
 })
-test('中盘即使三家已碰，二向听的南风暗杠和补杠也继续留',()=>{
+test('二向听的南风暗杠和补杠均不怕抢，未形成活听时可开杠',()=>{
   for(const dark of [true,false]){
     const g=pressure(fixture([28,2,3,10,15,18,24,26],33,36))
     if(dark)g.players[0].hand.unshift(28,28,28)
     else g.players[0].melds.push({kind:'碰',tile:28,from:1})
-    const a=predict(g)
+    A.deepEqual(predict(g),{kind:dark?'暗杠':'补杠',tile:28})
+    const a=G.decide(G.view(g,0),baseline)
     A.equal(a.kind,'出牌')
     A.notEqual(a.tile,28)
   }

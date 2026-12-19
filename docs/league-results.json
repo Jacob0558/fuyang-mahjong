@@ -1,0 +1,4643 @@
+{
+  "totals": {
+    "games": 1260000,
+    "seeds": 605000,
+    "steps": 82799057,
+    "draws": 144427,
+    "chunks": 2420,
+    "groups": 71
+  },
+  "result": [
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "pair": 0
+        },
+        "name": "s1",
+        "start": 1000000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        -0.8,
+        -1.5568,
+        -0.0432
+      ],
+      "points100": [
+        -5.91,
+        -10.9583,
+        -0.8617
+      ],
+      "flowers": 680,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1304,
+        "steps": 669640,
+        "winD": -40,
+        "winD2": 373,
+        "scoreD": -295.5,
+        "scoreD2": 16599.25,
+        "control": {
+          "seats": 20000,
+          "wins": 4428,
+          "flowers": 732,
+          "zha": 142,
+          "rob": 27,
+          "pongs": 24710,
+          "kongs": 954,
+          "earlyAdded": 117,
+          "earlyDark": 23,
+          "paidAll": 20,
+          "score": 591
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4268,
+          "flowers": 680,
+          "zha": 136,
+          "rob": 29,
+          "pongs": 23533,
+          "kongs": 915,
+          "earlyAdded": 125,
+          "earlyDark": 24,
+          "paidAll": 21,
+          "score": -591
+        }
+      }
+    },
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "pair": 4
+        },
+        "name": "s2",
+        "start": 1010000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        0.68,
+        -0.0531,
+        1.4131
+      ],
+      "points100": [
+        4.66,
+        -0.1771,
+        9.4971
+      ],
+      "flowers": 723,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1228,
+        "steps": 667098,
+        "winD": 34,
+        "winD2": 349.875,
+        "scoreD": 233,
+        "scoreD2": 15234,
+        "control": {
+          "seats": 20000,
+          "wins": 4318,
+          "flowers": 680,
+          "zha": 134,
+          "rob": 29,
+          "pongs": 24572,
+          "kongs": 902,
+          "earlyAdded": 114,
+          "earlyDark": 20,
+          "paidAll": 18,
+          "score": -466
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4454,
+          "flowers": 723,
+          "zha": 145,
+          "rob": 30,
+          "pongs": 24946,
+          "kongs": 950,
+          "earlyAdded": 114,
+          "earlyDark": 34,
+          "paidAll": 24,
+          "score": 466
+        }
+      }
+    },
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "pair": 7
+        },
+        "name": "s3",
+        "start": 1020000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        -1.77,
+        -2.5985,
+        -0.9415
+      ],
+      "points100": [
+        -9.08,
+        -14.611,
+        -3.549
+      ],
+      "flowers": 719,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1340,
+        "steps": 674929,
+        "winD": -88.5,
+        "winD2": 448.125,
+        "scoreD": -454,
+        "scoreD2": 19945.5,
+        "control": {
+          "seats": 20000,
+          "wins": 4507,
+          "flowers": 752,
+          "zha": 118,
+          "rob": 27,
+          "pongs": 24838,
+          "kongs": 994,
+          "earlyAdded": 142,
+          "earlyDark": 30,
+          "paidAll": 20,
+          "score": 908
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4153,
+          "flowers": 719,
+          "zha": 117,
+          "rob": 13,
+          "pongs": 24837,
+          "kongs": 962,
+          "earlyAdded": 135,
+          "earlyDark": 28,
+          "paidAll": 13,
+          "score": -908
+        }
+      }
+    },
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "low": 1.3
+        },
+        "name": "s4",
+        "start": 1030000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        -1.24,
+        -2.0602,
+        -0.4198
+      ],
+      "points100": [
+        -8.38,
+        -13.8188,
+        -2.9412
+      ],
+      "flowers": 657,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1286,
+        "steps": 673571,
+        "winD": -62,
+        "winD2": 438.5,
+        "scoreD": -419,
+        "scoreD2": 19281.5,
+        "control": {
+          "seats": 20000,
+          "wins": 4481,
+          "flowers": 734,
+          "zha": 145,
+          "rob": 22,
+          "pongs": 24549,
+          "kongs": 978,
+          "earlyAdded": 128,
+          "earlyDark": 34,
+          "paidAll": 19,
+          "score": 838
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4233,
+          "flowers": 657,
+          "zha": 139,
+          "rob": 28,
+          "pongs": 24597,
+          "kongs": 917,
+          "earlyAdded": 138,
+          "earlyDark": 37,
+          "paidAll": 16,
+          "score": -838
+        }
+      }
+    },
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "quality": 3
+        },
+        "name": "s5",
+        "start": 1040000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        -0.4,
+        -0.7535,
+        -0.0465
+      ],
+      "points100": [
+        -1.54,
+        -3.9346,
+        0.8546
+      ],
+      "flowers": 718,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1266,
+        "steps": 668159,
+        "winD": -20,
+        "winD2": 81.375,
+        "scoreD": -77,
+        "scoreD2": 3732,
+        "control": {
+          "seats": 20000,
+          "wins": 4407,
+          "flowers": 724,
+          "zha": 138,
+          "rob": 15,
+          "pongs": 24593,
+          "kongs": 940,
+          "earlyAdded": 107,
+          "earlyDark": 28,
+          "paidAll": 20,
+          "score": 154
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4327,
+          "flowers": 718,
+          "zha": 146,
+          "rob": 18,
+          "pongs": 24859,
+          "kongs": 941,
+          "earlyAdded": 112,
+          "earlyDark": 29,
+          "paidAll": 21,
+          "score": -154
+        }
+      }
+    },
+    {
+      "round": 1,
+      "config": {
+        "variant": {
+          "cap": 88
+        },
+        "name": "s6",
+        "start": 1050000,
+        "games": 10000
+      },
+      "games": 10000,
+      "winPP": [
+        1.345,
+        0.5376,
+        2.1524
+      ],
+      "points100": [
+        6.23,
+        0.7849,
+        11.6751
+      ],
+      "flowers": 719,
+      "data": {
+        "seeds": 5000,
+        "games": 10000,
+        "draws": 1253,
+        "steps": 663460,
+        "winD": 67.25,
+        "winD2": 425.0625,
+        "scoreD": 311.5,
+        "scoreD2": 19310.25,
+        "control": {
+          "seats": 20000,
+          "wins": 4239,
+          "flowers": 696,
+          "zha": 134,
+          "rob": 26,
+          "pongs": 24388,
+          "kongs": 931,
+          "earlyAdded": 130,
+          "earlyDark": 34,
+          "paidAll": 20,
+          "score": -623
+        },
+        "variant": {
+          "seats": 20000,
+          "wins": 4508,
+          "flowers": 719,
+          "zha": 136,
+          "rob": 28,
+          "pongs": 24567,
+          "kongs": 976,
+          "earlyAdded": 124,
+          "earlyDark": 36,
+          "paidAll": 18,
+          "score": 623
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "pair": 3
+        },
+        "name": "t1",
+        "start": 1100000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.0583,
+        -0.6286,
+        0.512
+      ],
+      "points100": [
+        0.3333,
+        -3.5236,
+        4.1902
+      ],
+      "flowers": 833,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1532,
+        "steps": 803632,
+        "winD": -3.5,
+        "winD2": 304.75,
+        "scoreD": 20,
+        "scoreD2": 13938,
+        "control": {
+          "seats": 24000,
+          "wins": 5241,
+          "flowers": 822,
+          "zha": 145,
+          "rob": 43,
+          "pongs": 29525,
+          "kongs": 1113,
+          "earlyAdded": 143,
+          "earlyDark": 38,
+          "paidAll": 14,
+          "score": -40
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5227,
+          "flowers": 833,
+          "zha": 155,
+          "rob": 39,
+          "pongs": 29746,
+          "kongs": 1134,
+          "earlyAdded": 153,
+          "earlyDark": 42,
+          "paidAll": 23,
+          "score": 40
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "pair": 4
+        },
+        "name": "t2",
+        "start": 1110000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.6917,
+        -1.3685,
+        -0.0148
+      ],
+      "points100": [
+        -3.0417,
+        -7.571,
+        1.4876
+      ],
+      "flowers": 848,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1574,
+        "steps": 808398,
+        "winD": -41.5,
+        "winD2": 429.5,
+        "scoreD": -182.5,
+        "scoreD2": 19226.75,
+        "control": {
+          "seats": 24000,
+          "wins": 5296,
+          "flowers": 862,
+          "zha": 180,
+          "rob": 28,
+          "pongs": 29826,
+          "kongs": 1170,
+          "earlyAdded": 148,
+          "earlyDark": 43,
+          "paidAll": 29,
+          "score": 365
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5130,
+          "flowers": 848,
+          "zha": 177,
+          "rob": 35,
+          "pongs": 30039,
+          "kongs": 1133,
+          "earlyAdded": 148,
+          "earlyDark": 32,
+          "paidAll": 16,
+          "score": -365
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "low": 0.15
+        },
+        "name": "t3",
+        "start": 1120000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        1.1,
+        0.4069,
+        1.7931
+      ],
+      "points100": [
+        5.3333,
+        0.7389,
+        9.9278
+      ],
+      "flowers": 846,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1524,
+        "steps": 797752,
+        "winD": 66,
+        "winD2": 450.875,
+        "scoreD": 320,
+        "scoreD2": 19795,
+        "control": {
+          "seats": 24000,
+          "wins": 5106,
+          "flowers": 791,
+          "zha": 173,
+          "rob": 29,
+          "pongs": 29236,
+          "kongs": 1104,
+          "earlyAdded": 162,
+          "earlyDark": 48,
+          "paidAll": 24,
+          "score": -640
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5370,
+          "flowers": 846,
+          "zha": 153,
+          "rob": 32,
+          "pongs": 29312,
+          "kongs": 1144,
+          "earlyAdded": 147,
+          "earlyDark": 33,
+          "paidAll": 22,
+          "score": 640
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "quality": 0
+        },
+        "name": "t4",
+        "start": 1130000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.0583,
+        -0.4423,
+        0.559
+      ],
+      "points100": [
+        0.2,
+        -3.3162,
+        3.7162
+      ],
+      "flowers": 867,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1552,
+        "steps": 806299,
+        "winD": 3.5,
+        "winD2": 234.875,
+        "scoreD": 12,
+        "scoreD2": 11584,
+        "control": {
+          "seats": 24000,
+          "wins": 5217,
+          "flowers": 878,
+          "zha": 165,
+          "rob": 35,
+          "pongs": 29750,
+          "kongs": 1151,
+          "earlyAdded": 131,
+          "earlyDark": 36,
+          "paidAll": 25,
+          "score": -24
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5231,
+          "flowers": 867,
+          "zha": 167,
+          "rob": 30,
+          "pongs": 29511,
+          "kongs": 1167,
+          "earlyAdded": 144,
+          "earlyDark": 38,
+          "paidAll": 16,
+          "score": 24
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "zha": 0
+        },
+        "name": "t5",
+        "start": 1140000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.1375,
+        -0.3232,
+        0.0482
+      ],
+      "points100": [
+        -1.75,
+        -3.0577,
+        -0.4423
+      ],
+      "flowers": 832,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1541,
+        "steps": 803083,
+        "winD": -8.25,
+        "winD2": 32.3125,
+        "scoreD": -105,
+        "scoreD2": 1604,
+        "control": {
+          "seats": 24000,
+          "wins": 5246,
+          "flowers": 837,
+          "zha": 166,
+          "rob": 31,
+          "pongs": 29487,
+          "kongs": 1145,
+          "earlyAdded": 166,
+          "earlyDark": 41,
+          "paidAll": 21,
+          "score": 210
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5213,
+          "flowers": 832,
+          "zha": 138,
+          "rob": 28,
+          "pongs": 29421,
+          "kongs": 1141,
+          "earlyAdded": 168,
+          "earlyDark": 40,
+          "paidAll": 21,
+          "score": -210
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "zha": 130
+        },
+        "name": "t6",
+        "start": 1150000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.0833,
+        -0.1735,
+        0.0069
+      ],
+      "points100": [
+        0.15,
+        -0.4533,
+        0.7533
+      ],
+      "flowers": 856,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1516,
+        "steps": 801547,
+        "winD": -5,
+        "winD2": 7.625,
+        "scoreD": 9,
+        "scoreD2": 341,
+        "control": {
+          "seats": 24000,
+          "wins": 5252,
+          "flowers": 854,
+          "zha": 194,
+          "rob": 39,
+          "pongs": 29662,
+          "kongs": 1152,
+          "earlyAdded": 146,
+          "earlyDark": 43,
+          "paidAll": 19,
+          "score": -18
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5232,
+          "flowers": 856,
+          "zha": 208,
+          "rob": 39,
+          "pongs": 29684,
+          "kongs": 1154,
+          "earlyAdded": 145,
+          "earlyDark": 43,
+          "paidAll": 20,
+          "score": 18
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "defense": 0
+        },
+        "name": "t7",
+        "start": 1160000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.1,
+        -0.0026,
+        0.2026
+      ],
+      "points100": [
+        0.2083,
+        -0.4971,
+        0.9137
+      ],
+      "flowers": 840,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1574,
+        "steps": 804119,
+        "winD": 6,
+        "winD2": 9.875,
+        "scoreD": 12.5,
+        "scoreD2": 466.25,
+        "control": {
+          "seats": 24000,
+          "wins": 5201,
+          "flowers": 832,
+          "zha": 157,
+          "rob": 36,
+          "pongs": 29771,
+          "kongs": 1109,
+          "earlyAdded": 143,
+          "earlyDark": 30,
+          "paidAll": 26,
+          "score": -25
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5225,
+          "flowers": 840,
+          "zha": 154,
+          "rob": 37,
+          "pongs": 29743,
+          "kongs": 1119,
+          "earlyAdded": 143,
+          "earlyDark": 30,
+          "paidAll": 34,
+          "score": 25
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "defense": 25
+        },
+        "name": "t8",
+        "start": 1170000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.0083,
+        -0.0222,
+        0.0389
+      ],
+      "points100": [
+        0.025,
+        -0.2527,
+        0.3027
+      ],
+      "flowers": 839,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1552,
+        "steps": 799800,
+        "winD": 0.5,
+        "winD2": 0.875,
+        "scoreD": 1.5,
+        "scoreD2": 72.25,
+        "control": {
+          "seats": 24000,
+          "wins": 5223,
+          "flowers": 839,
+          "zha": 153,
+          "rob": 29,
+          "pongs": 29524,
+          "kongs": 1114,
+          "earlyAdded": 131,
+          "earlyDark": 45,
+          "paidAll": 23,
+          "score": -3
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5225,
+          "flowers": 839,
+          "zha": 153,
+          "rob": 29,
+          "pongs": 29527,
+          "kongs": 1114,
+          "earlyAdded": 131,
+          "earlyDark": 45,
+          "paidAll": 22,
+          "score": 3
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "call": -8
+        },
+        "name": "t9",
+        "start": 1180000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.2125,
+        -0.1199,
+        0.5449
+      ],
+      "points100": [
+        0.925,
+        -1.3117,
+        3.1617
+      ],
+      "flowers": 840,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1529,
+        "steps": 799892,
+        "winD": 12.75,
+        "winD2": 103.5625,
+        "scoreD": 55.5,
+        "scoreD2": 4687.75,
+        "control": {
+          "seats": 24000,
+          "wins": 5210,
+          "flowers": 837,
+          "zha": 161,
+          "rob": 34,
+          "pongs": 29295,
+          "kongs": 1130,
+          "earlyAdded": 151,
+          "earlyDark": 35,
+          "paidAll": 21,
+          "score": -111
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5261,
+          "flowers": 840,
+          "zha": 162,
+          "rob": 36,
+          "pongs": 28036,
+          "kongs": 1138,
+          "earlyAdded": 148,
+          "earlyDark": 36,
+          "paidAll": 23,
+          "score": 111
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "call": 10
+        },
+        "name": "t10",
+        "start": 1190000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.1292,
+        -0.301,
+        0.0427
+      ],
+      "points100": [
+        -1.0083,
+        -2.2468,
+        0.2302
+      ],
+      "flowers": 858,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1509,
+        "steps": 804404,
+        "winD": -7.75,
+        "winD2": 27.6875,
+        "scoreD": -60.5,
+        "scoreD2": 1437.75,
+        "control": {
+          "seats": 24000,
+          "wins": 5261,
+          "flowers": 872,
+          "zha": 166,
+          "rob": 27,
+          "pongs": 29630,
+          "kongs": 1164,
+          "earlyAdded": 158,
+          "earlyDark": 43,
+          "paidAll": 20,
+          "score": 121
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5230,
+          "flowers": 858,
+          "zha": 165,
+          "rob": 28,
+          "pongs": 29971,
+          "kongs": 1157,
+          "earlyAdded": 165,
+          "earlyDark": 44,
+          "paidAll": 20,
+          "score": -121
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "future": 18
+        },
+        "name": "t11",
+        "start": 1200000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.1875,
+        -0.0485,
+        0.4235
+      ],
+      "points100": [
+        6.3833,
+        4.4759,
+        8.2908
+      ],
+      "flowers": 1012,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1521,
+        "steps": 797380,
+        "winD": 11.25,
+        "winD2": 52.1875,
+        "scoreD": 383,
+        "scoreD2": 3433.5,
+        "control": {
+          "seats": 24000,
+          "wins": 5217,
+          "flowers": 855,
+          "zha": 166,
+          "rob": 26,
+          "pongs": 29332,
+          "kongs": 1148,
+          "earlyAdded": 156,
+          "earlyDark": 31,
+          "paidAll": 33,
+          "score": -766
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5262,
+          "flowers": 1012,
+          "zha": 164,
+          "rob": 25,
+          "pongs": 29350,
+          "kongs": 1307,
+          "earlyAdded": 157,
+          "earlyDark": 31,
+          "paidAll": 18,
+          "score": 766
+        }
+      }
+    },
+    {
+      "round": 2,
+      "config": {
+        "variant": {
+          "skip": 1
+        },
+        "name": "t12",
+        "start": 1210000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.0083,
+        -0.0389,
+        0.0222
+      ],
+      "points100": [
+        -0.1,
+        -0.2789,
+        0.0789
+      ],
+      "flowers": 830,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1560,
+        "steps": 795790,
+        "winD": -0.5,
+        "winD2": 0.875,
+        "scoreD": -6,
+        "scoreD2": 30,
+        "control": {
+          "seats": 24000,
+          "wins": 5221,
+          "flowers": 832,
+          "zha": 155,
+          "rob": 36,
+          "pongs": 29148,
+          "kongs": 1084,
+          "earlyAdded": 122,
+          "earlyDark": 37,
+          "paidAll": 18,
+          "score": 12
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5219,
+          "flowers": 830,
+          "zha": 155,
+          "rob": 36,
+          "pongs": 29147,
+          "kongs": 1082,
+          "earlyAdded": 122,
+          "earlyDark": 37,
+          "paidAll": 18,
+          "score": -12
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "cap": 95
+        },
+        "name": "u1",
+        "start": 1300000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        0.5214,
+        -0.1702,
+        1.2131
+      ],
+      "points100": [
+        2.2929,
+        -2.2743,
+        6.86
+      ],
+      "flowers": 969,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1672,
+        "steps": 926462,
+        "winD": 36.5,
+        "winD2": 610.25,
+        "scoreD": 160.5,
+        "scoreD2": 26605.75,
+        "control": {
+          "seats": 28000,
+          "wins": 6091,
+          "flowers": 961,
+          "zha": 194,
+          "rob": 39,
+          "pongs": 34082,
+          "kongs": 1315,
+          "earlyAdded": 179,
+          "earlyDark": 50,
+          "paidAll": 23,
+          "score": -321
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6237,
+          "flowers": 969,
+          "zha": 190,
+          "rob": 38,
+          "pongs": 34283,
+          "kongs": 1269,
+          "earlyAdded": 148,
+          "earlyDark": 45,
+          "paidAll": 21,
+          "score": 321
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1
+        },
+        "name": "u2",
+        "start": 1310000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        1.4393,
+        0.7266,
+        2.152
+      ],
+      "points100": [
+        5.2857,
+        0.5667,
+        10.0048
+      ],
+      "flowers": 999,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1741,
+        "steps": 927361,
+        "winD": 100.75,
+        "winD2": 649.1875,
+        "scoreD": 370,
+        "scoreD2": 28420.5,
+        "control": {
+          "seats": 28000,
+          "wins": 5928,
+          "flowers": 983,
+          "zha": 213,
+          "rob": 30,
+          "pongs": 34113,
+          "kongs": 1321,
+          "earlyAdded": 170,
+          "earlyDark": 41,
+          "paidAll": 35,
+          "score": -740
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6331,
+          "flowers": 999,
+          "zha": 180,
+          "rob": 37,
+          "pongs": 34663,
+          "kongs": 1306,
+          "earlyAdded": 158,
+          "earlyDark": 37,
+          "paidAll": 25,
+          "score": 740
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "cap": 98,
+          "low": 0.15
+        },
+        "name": "u3",
+        "start": 1320000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        0.8964,
+        0.1809,
+        1.6119
+      ],
+      "points100": [
+        4.3429,
+        -0.4863,
+        9.172
+      ],
+      "flowers": 1050,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1631,
+        "steps": 925808,
+        "winD": 62.75,
+        "winD2": 653.4375,
+        "scoreD": 304,
+        "scoreD2": 29754.5,
+        "control": {
+          "seats": 28000,
+          "wins": 6059,
+          "flowers": 1017,
+          "zha": 188,
+          "rob": 36,
+          "pongs": 34386,
+          "kongs": 1329,
+          "earlyAdded": 150,
+          "earlyDark": 43,
+          "paidAll": 26,
+          "score": -608
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6310,
+          "flowers": 1050,
+          "zha": 170,
+          "rob": 48,
+          "pongs": 34738,
+          "kongs": 1356,
+          "earlyAdded": 158,
+          "earlyDark": 35,
+          "paidAll": 30,
+          "score": 608
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "low": 0
+        },
+        "name": "u4",
+        "start": 1330000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        -0.2393,
+        -0.94,
+        0.4614
+      ],
+      "points100": [
+        -1.1429,
+        -5.8189,
+        3.5332
+      ],
+      "flowers": 981,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1729,
+        "steps": 933363,
+        "winD": -16.75,
+        "winD2": 626.1875,
+        "scoreD": -80,
+        "scoreD2": 27886.5,
+        "control": {
+          "seats": 28000,
+          "wins": 6169,
+          "flowers": 995,
+          "zha": 199,
+          "rob": 34,
+          "pongs": 34472,
+          "kongs": 1321,
+          "earlyAdded": 158,
+          "earlyDark": 34,
+          "paidAll": 28,
+          "score": 160
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6102,
+          "flowers": 981,
+          "zha": 206,
+          "rob": 42,
+          "pongs": 34970,
+          "kongs": 1281,
+          "earlyAdded": 150,
+          "earlyDark": 36,
+          "paidAll": 33,
+          "score": -160
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "low": 0.25,
+          "pongLow": 1
+        },
+        "name": "u5",
+        "start": 1340000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        0.7107,
+        0.118,
+        1.3035
+      ],
+      "points100": [
+        3.9214,
+        -0.0781,
+        7.9209
+      ],
+      "flowers": 1022,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1803,
+        "steps": 932443,
+        "winD": 49.75,
+        "winD2": 448.4375,
+        "scoreD": 274.5,
+        "scoreD2": 20410.75,
+        "control": {
+          "seats": 28000,
+          "wins": 5999,
+          "flowers": 1002,
+          "zha": 169,
+          "rob": 29,
+          "pongs": 34426,
+          "kongs": 1335,
+          "earlyAdded": 181,
+          "earlyDark": 48,
+          "paidAll": 23,
+          "score": -549
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6198,
+          "flowers": 1022,
+          "zha": 179,
+          "rob": 34,
+          "pongs": 34636,
+          "kongs": 1334,
+          "earlyAdded": 172,
+          "earlyDark": 42,
+          "paidAll": 29,
+          "score": 549
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "low": 0.2,
+          "pongLow": -1
+        },
+        "name": "u6",
+        "start": 1350000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        0.4429,
+        -0.2056,
+        1.0913
+      ],
+      "points100": [
+        1.4214,
+        -2.872,
+        5.7149
+      ],
+      "flowers": 1003,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1724,
+        "steps": 931024,
+        "winD": 31,
+        "winD2": 536.375,
+        "scoreD": 99.5,
+        "scoreD2": 23510.25,
+        "control": {
+          "seats": 28000,
+          "wins": 6076,
+          "flowers": 995,
+          "zha": 194,
+          "rob": 45,
+          "pongs": 34172,
+          "kongs": 1327,
+          "earlyAdded": 177,
+          "earlyDark": 48,
+          "paidAll": 18,
+          "score": -199
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6200,
+          "flowers": 1003,
+          "zha": 189,
+          "rob": 36,
+          "pongs": 33819,
+          "kongs": 1306,
+          "earlyAdded": 152,
+          "earlyDark": 44,
+          "paidAll": 34,
+          "score": 199
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "smooth": 24
+        },
+        "name": "u7",
+        "start": 1360000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        1.2357,
+        0.5173,
+        1.9542
+      ],
+      "points100": [
+        4.8357,
+        0.0969,
+        9.5745
+      ],
+      "flowers": 1012,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1562,
+        "steps": 922684,
+        "winD": 86.5,
+        "winD2": 659.375,
+        "scoreD": 338.5,
+        "scoreD2": 28655.25,
+        "control": {
+          "seats": 28000,
+          "wins": 6046,
+          "flowers": 985,
+          "zha": 188,
+          "rob": 32,
+          "pongs": 33904,
+          "kongs": 1296,
+          "earlyAdded": 189,
+          "earlyDark": 42,
+          "paidAll": 34,
+          "score": -677
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6392,
+          "flowers": 1012,
+          "zha": 158,
+          "rob": 31,
+          "pongs": 34230,
+          "kongs": 1328,
+          "earlyAdded": 170,
+          "earlyDark": 45,
+          "paidAll": 25,
+          "score": 677
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "smooth": 40,
+          "quality": 0
+        },
+        "name": "u8",
+        "start": 1370000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        1.4393,
+        0.7181,
+        2.1604
+      ],
+      "points100": [
+        6.95,
+        2.2175,
+        11.6825
+      ],
+      "flowers": 984,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1675,
+        "steps": 930538,
+        "winD": 100.75,
+        "winD2": 664.6875,
+        "scoreD": 486.5,
+        "scoreD2": 28596.75,
+        "control": {
+          "seats": 28000,
+          "wins": 5961,
+          "flowers": 961,
+          "zha": 165,
+          "rob": 26,
+          "pongs": 34012,
+          "kongs": 1290,
+          "earlyAdded": 168,
+          "earlyDark": 48,
+          "paidAll": 19,
+          "score": -973
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6364,
+          "flowers": 984,
+          "zha": 184,
+          "rob": 32,
+          "pongs": 34321,
+          "kongs": 1290,
+          "earlyAdded": 168,
+          "earlyDark": 37,
+          "paidAll": 27,
+          "score": 973
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "smooth": 40,
+          "low": 0.2,
+          "quality": 0
+        },
+        "name": "u9",
+        "start": 1380000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        0.4179,
+        -0.3143,
+        1.15
+      ],
+      "points100": [
+        0.3214,
+        -4.5988,
+        5.2417
+      ],
+      "flowers": 970,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1737,
+        "steps": 928921,
+        "winD": 29.25,
+        "winD2": 683.6875,
+        "scoreD": 22.5,
+        "scoreD2": 30874.25,
+        "control": {
+          "seats": 28000,
+          "wins": 6073,
+          "flowers": 1023,
+          "zha": 186,
+          "rob": 40,
+          "pongs": 34231,
+          "kongs": 1353,
+          "earlyAdded": 168,
+          "earlyDark": 44,
+          "paidAll": 30,
+          "score": -45
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6190,
+          "flowers": 970,
+          "zha": 194,
+          "rob": 43,
+          "pongs": 34473,
+          "kongs": 1323,
+          "earlyAdded": 171,
+          "earlyDark": 47,
+          "paidAll": 18,
+          "score": 45
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "endWait": 1
+        },
+        "name": "u10",
+        "start": 1390000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        -0.0036,
+        -0.2297,
+        0.2225
+      ],
+      "points100": [
+        -0.3143,
+        -1.8674,
+        1.2389
+      ],
+      "flowers": 941,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1729,
+        "steps": 933165,
+        "winD": -0.25,
+        "winD2": 65.1875,
+        "scoreD": -22,
+        "scoreD2": 3076.5,
+        "control": {
+          "seats": 28000,
+          "wins": 6136,
+          "flowers": 948,
+          "zha": 195,
+          "rob": 34,
+          "pongs": 34262,
+          "kongs": 1277,
+          "earlyAdded": 172,
+          "earlyDark": 39,
+          "paidAll": 26,
+          "score": 44
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6135,
+          "flowers": 941,
+          "zha": 195,
+          "rob": 33,
+          "pongs": 34129,
+          "kongs": 1272,
+          "earlyAdded": 172,
+          "earlyDark": 40,
+          "paidAll": 25,
+          "score": -44
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "endWait": 2,
+          "low": 1
+        },
+        "name": "u11",
+        "start": 1400000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        -0.7536,
+        -1.4193,
+        -0.0879
+      ],
+      "points100": [
+        -3.9286,
+        -8.3641,
+        0.507
+      ],
+      "flowers": 996,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1817,
+        "steps": 937945,
+        "winD": -52.75,
+        "winD2": 565.5625,
+        "scoreD": -275,
+        "scoreD2": 25101.5,
+        "control": {
+          "seats": 28000,
+          "wins": 6197,
+          "flowers": 1025,
+          "zha": 174,
+          "rob": 39,
+          "pongs": 34429,
+          "kongs": 1355,
+          "earlyAdded": 195,
+          "earlyDark": 34,
+          "paidAll": 30,
+          "score": 550
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 5986,
+          "flowers": 996,
+          "zha": 190,
+          "rob": 37,
+          "pongs": 34306,
+          "kongs": 1299,
+          "earlyAdded": 170,
+          "earlyDark": 33,
+          "paidAll": 31,
+          "score": -550
+        }
+      }
+    },
+    {
+      "round": 3,
+      "config": {
+        "variant": {
+          "endWait": 1,
+          "low": 0.2,
+          "cap": 95
+        },
+        "name": "u12",
+        "start": 1410000,
+        "games": 14000
+      },
+      "games": 14000,
+      "winPP": [
+        1.275,
+        0.5638,
+        1.9862
+      ],
+      "points100": [
+        7.4571,
+        2.6914,
+        12.2229
+      ],
+      "flowers": 1042,
+      "data": {
+        "seeds": 7000,
+        "games": 14000,
+        "draws": 1687,
+        "steps": 927000,
+        "winD": 89.25,
+        "winD2": 646.1875,
+        "scoreD": 522,
+        "scoreD2": 29005,
+        "control": {
+          "seats": 28000,
+          "wins": 5978,
+          "flowers": 984,
+          "zha": 201,
+          "rob": 40,
+          "pongs": 34148,
+          "kongs": 1325,
+          "earlyAdded": 169,
+          "earlyDark": 37,
+          "paidAll": 30,
+          "score": -1044
+        },
+        "variant": {
+          "seats": 28000,
+          "wins": 6335,
+          "flowers": 1042,
+          "zha": 203,
+          "rob": 47,
+          "pongs": 34380,
+          "kongs": 1362,
+          "earlyAdded": 172,
+          "earlyDark": 37,
+          "paidAll": 28,
+          "score": 1044
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "look": 0.65
+        },
+        "name": "v1",
+        "start": 1500000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.3042,
+        -0.1022,
+        0.7106
+      ],
+      "points100": [
+        0.775,
+        -1.9948,
+        3.5448
+      ],
+      "flowers": 858,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1479,
+        "steps": 797521,
+        "winD": 18.25,
+        "winD2": 154.8125,
+        "scoreD": 46.5,
+        "scoreD2": 7188.25,
+        "control": {
+          "seats": 24000,
+          "wins": 5224,
+          "flowers": 847,
+          "zha": 174,
+          "rob": 38,
+          "pongs": 29270,
+          "kongs": 1121,
+          "earlyAdded": 135,
+          "earlyDark": 27,
+          "paidAll": 24,
+          "score": -93
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5297,
+          "flowers": 858,
+          "zha": 170,
+          "rob": 35,
+          "pongs": 29082,
+          "kongs": 1151,
+          "earlyAdded": 147,
+          "earlyDark": 27,
+          "paidAll": 33,
+          "score": 93
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "look": 1
+        },
+        "name": "v2",
+        "start": 1510000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        -0.3167,
+        -0.8374,
+        0.2041
+      ],
+      "points100": [
+        -3.6167,
+        -7.0193,
+        -0.214
+      ],
+      "flowers": 775,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1454,
+        "steps": 802373,
+        "winD": -19,
+        "winD2": 254.125,
+        "scoreD": -217,
+        "scoreD2": 10856,
+        "control": {
+          "seats": 24000,
+          "wins": 5311,
+          "flowers": 851,
+          "zha": 154,
+          "rob": 35,
+          "pongs": 29444,
+          "kongs": 1118,
+          "earlyAdded": 135,
+          "earlyDark": 28,
+          "paidAll": 20,
+          "score": 434
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5235,
+          "flowers": 775,
+          "zha": 156,
+          "rob": 36,
+          "pongs": 28844,
+          "kongs": 1030,
+          "earlyAdded": 137,
+          "earlyDark": 27,
+          "paidAll": 23,
+          "score": -434
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "smooth": 40,
+          "quality": 0,
+          "future": 18
+        },
+        "name": "v3",
+        "start": 1520000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        1.4333,
+        0.6481,
+        2.2186
+      ],
+      "points100": [
+        13.8333,
+        8.5402,
+        19.1265
+      ],
+      "flowers": 1028,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1434,
+        "steps": 793370,
+        "winD": 86,
+        "winD2": 579,
+        "scoreD": 830,
+        "scoreD2": 26366,
+        "control": {
+          "seats": 24000,
+          "wins": 5111,
+          "flowers": 775,
+          "zha": 162,
+          "rob": 35,
+          "pongs": 29141,
+          "kongs": 1033,
+          "earlyAdded": 146,
+          "earlyDark": 32,
+          "paidAll": 29,
+          "score": -1660
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5455,
+          "flowers": 1028,
+          "zha": 170,
+          "rob": 28,
+          "pongs": 29353,
+          "kongs": 1282,
+          "earlyAdded": 126,
+          "earlyDark": 16,
+          "paidAll": 29,
+          "score": 1660
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18
+        },
+        "name": "v4",
+        "start": 1530000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        0.9583,
+        0.1707,
+        1.7459
+      ],
+      "points100": [
+        10.3333,
+        4.9379,
+        15.7287
+      ],
+      "flowers": 1020,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1398,
+        "steps": 791492,
+        "winD": 57.5,
+        "winD2": 581.75,
+        "scoreD": 620,
+        "scoreD2": 27339,
+        "control": {
+          "seats": 24000,
+          "wins": 5186,
+          "flowers": 839,
+          "zha": 165,
+          "rob": 40,
+          "pongs": 29071,
+          "kongs": 1118,
+          "earlyAdded": 145,
+          "earlyDark": 27,
+          "paidAll": 27,
+          "score": -1240
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5416,
+          "flowers": 1020,
+          "zha": 163,
+          "rob": 28,
+          "pongs": 29586,
+          "kongs": 1271,
+          "earlyAdded": 135,
+          "earlyDark": 31,
+          "paidAll": 23,
+          "score": 1240
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "smooth": 40,
+          "quality": 0,
+          "future": 18,
+          "look": 1
+        },
+        "name": "v5",
+        "start": 1540000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        1.7833,
+        0.9886,
+        2.578
+      ],
+      "points100": [
+        12.2583,
+        6.9441,
+        17.5726
+      ],
+      "flowers": 997,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1362,
+        "steps": 787629,
+        "winD": 107,
+        "winD2": 593.625,
+        "scoreD": 735.5,
+        "scoreD2": 26550.75,
+        "control": {
+          "seats": 24000,
+          "wins": 5105,
+          "flowers": 819,
+          "zha": 183,
+          "rob": 33,
+          "pongs": 28905,
+          "kongs": 1115,
+          "earlyAdded": 150,
+          "earlyDark": 29,
+          "paidAll": 22,
+          "score": -1471
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5533,
+          "flowers": 997,
+          "zha": 151,
+          "rob": 35,
+          "pongs": 28712,
+          "kongs": 1282,
+          "earlyAdded": 133,
+          "earlyDark": 39,
+          "paidAll": 17,
+          "score": 1471
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "smooth": 40,
+          "quality": 1,
+          "future": 18,
+          "look": 0.65
+        },
+        "name": "v6",
+        "start": 1550000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        1.9083,
+        1.1281,
+        2.6885
+      ],
+      "points100": [
+        15.3417,
+        10.0625,
+        20.6208
+      ],
+      "flowers": 992,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1408,
+        "steps": 791550,
+        "winD": 114.5,
+        "winD2": 572.5,
+        "scoreD": 920.5,
+        "scoreD2": 26253.25,
+        "control": {
+          "seats": 24000,
+          "wins": 5067,
+          "flowers": 796,
+          "zha": 139,
+          "rob": 42,
+          "pongs": 29303,
+          "kongs": 1066,
+          "earlyAdded": 134,
+          "earlyDark": 38,
+          "paidAll": 26,
+          "score": -1841
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5525,
+          "flowers": 992,
+          "zha": 158,
+          "rob": 30,
+          "pongs": 29102,
+          "kongs": 1289,
+          "earlyAdded": 152,
+          "earlyDark": 39,
+          "paidAll": 25,
+          "score": 1841
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "name": "v7",
+        "start": 1560000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        2.3625,
+        1.579,
+        3.146
+      ],
+      "points100": [
+        18.9333,
+        13.5595,
+        24.3072
+      ],
+      "flowers": 1007,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1423,
+        "steps": 791561,
+        "winD": 141.75,
+        "winD2": 578.5625,
+        "scoreD": 1136,
+        "scoreD2": 27272.5,
+        "control": {
+          "seats": 24000,
+          "wins": 5005,
+          "flowers": 785,
+          "zha": 154,
+          "rob": 37,
+          "pongs": 29101,
+          "kongs": 1062,
+          "earlyAdded": 135,
+          "earlyDark": 38,
+          "paidAll": 33,
+          "score": -2272
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5572,
+          "flowers": 1007,
+          "zha": 182,
+          "rob": 35,
+          "pongs": 29205,
+          "kongs": 1280,
+          "earlyAdded": 148,
+          "earlyDark": 34,
+          "paidAll": 27,
+          "score": 2272
+        }
+      }
+    },
+    {
+      "round": 4,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 10,
+          "look": 0.65,
+          "low": 0.3
+        },
+        "name": "v8",
+        "start": 1570000,
+        "games": 12000
+      },
+      "games": 12000,
+      "winPP": [
+        2.1125,
+        1.3233,
+        2.9017
+      ],
+      "points100": [
+        13.9,
+        8.5961,
+        19.2039
+      ],
+      "flowers": 949,
+      "data": {
+        "seeds": 6000,
+        "games": 12000,
+        "draws": 1381,
+        "steps": 792336,
+        "winD": 126.75,
+        "winD2": 586.1875,
+        "scoreD": 834,
+        "scoreD2": 26473.5,
+        "control": {
+          "seats": 24000,
+          "wins": 5056,
+          "flowers": 802,
+          "zha": 180,
+          "rob": 25,
+          "pongs": 29075,
+          "kongs": 1096,
+          "earlyAdded": 160,
+          "earlyDark": 37,
+          "paidAll": 26,
+          "score": -1668
+        },
+        "variant": {
+          "seats": 24000,
+          "wins": 5563,
+          "flowers": 949,
+          "zha": 169,
+          "rob": 33,
+          "pongs": 29255,
+          "kongs": 1213,
+          "earlyAdded": 133,
+          "earlyDark": 43,
+          "paidAll": 28,
+          "score": 1668
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65
+        },
+        "name": "w1",
+        "start": 1700000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.3864,
+        -0.0483,
+        0.821
+      ],
+      "points100": [
+        3.0455,
+        0.0729,
+        6.018
+      ],
+      "flowers": 896,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1151,
+        "steps": 718168,
+        "winD": 21.25,
+        "winD2": 148.8125,
+        "scoreD": 167.5,
+        "scoreD2": 6961.75,
+        "control": {
+          "seats": 22000,
+          "wins": 4882,
+          "flowers": 849,
+          "zha": 135,
+          "rob": 25,
+          "pongs": 26352,
+          "kongs": 1096,
+          "earlyAdded": 143,
+          "earlyDark": 30,
+          "paidAll": 25,
+          "score": -335
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4967,
+          "flowers": 896,
+          "zha": 133,
+          "rob": 23,
+          "pongs": 26541,
+          "kongs": 1149,
+          "earlyAdded": 144,
+          "earlyDark": 31,
+          "paidAll": 34,
+          "score": 335
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0
+        },
+        "name": "w2",
+        "start": 1710000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.0182,
+        -0.5238,
+        0.5601
+      ],
+      "points100": [
+        -0.2091,
+        -3.9547,
+        3.5365
+      ],
+      "flowers": 905,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1144,
+        "steps": 717387,
+        "winD": 1,
+        "winD2": 231.25,
+        "scoreD": -11.5,
+        "scoreD2": 11045.25,
+        "control": {
+          "seats": 22000,
+          "wins": 4926,
+          "flowers": 902,
+          "zha": 138,
+          "rob": 30,
+          "pongs": 26415,
+          "kongs": 1185,
+          "earlyAdded": 148,
+          "earlyDark": 37,
+          "paidAll": 31,
+          "score": 23
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4930,
+          "flowers": 905,
+          "zha": 128,
+          "rob": 32,
+          "pongs": 26854,
+          "kongs": 1177,
+          "earlyAdded": 153,
+          "earlyDark": 31,
+          "paidAll": 36,
+          "score": -23
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "pair": 3
+        },
+        "name": "w3",
+        "start": 1720000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.2045,
+        -0.0434,
+        0.4525
+      ],
+      "points100": [
+        0.8727,
+        -0.7837,
+        2.5291
+      ],
+      "flowers": 875,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1175,
+        "steps": 710315,
+        "winD": 11.25,
+        "winD2": 48.4375,
+        "scoreD": 48,
+        "scoreD2": 2160.5,
+        "control": {
+          "seats": 22000,
+          "wins": 4890,
+          "flowers": 869,
+          "zha": 145,
+          "rob": 37,
+          "pongs": 26088,
+          "kongs": 1126,
+          "earlyAdded": 140,
+          "earlyDark": 27,
+          "paidAll": 26,
+          "score": -96
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4935,
+          "flowers": 875,
+          "zha": 147,
+          "rob": 32,
+          "pongs": 26201,
+          "kongs": 1133,
+          "earlyAdded": 134,
+          "earlyDark": 28,
+          "paidAll": 26,
+          "score": 96
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "pair": 1
+        },
+        "name": "w4",
+        "start": 1730000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        -0.2773,
+        -0.6466,
+        0.0921
+      ],
+      "points100": [
+        -2.1909,
+        -4.7391,
+        0.3573
+      ],
+      "flowers": 857,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1249,
+        "steps": 717074,
+        "winD": -15.25,
+        "winD2": 107.4375,
+        "scoreD": -120.5,
+        "scoreD2": 5114.75,
+        "control": {
+          "seats": 22000,
+          "wins": 4906,
+          "flowers": 878,
+          "zha": 146,
+          "rob": 30,
+          "pongs": 26044,
+          "kongs": 1150,
+          "earlyAdded": 152,
+          "earlyDark": 30,
+          "paidAll": 35,
+          "score": 241
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4845,
+          "flowers": 857,
+          "zha": 141,
+          "rob": 30,
+          "pongs": 25701,
+          "kongs": 1136,
+          "earlyAdded": 156,
+          "earlyDark": 32,
+          "paidAll": 32,
+          "score": -241
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "quality": 0
+        },
+        "name": "w5",
+        "start": 1740000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.4136,
+        -0.059,
+        0.8862
+      ],
+      "points100": [
+        4.1091,
+        0.8084,
+        7.4098
+      ],
+      "flowers": 861,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1193,
+        "steps": 714441,
+        "winD": 22.75,
+        "winD2": 175.9375,
+        "scoreD": 226,
+        "scoreD2": 8586.5,
+        "control": {
+          "seats": 22000,
+          "wins": 4858,
+          "flowers": 818,
+          "zha": 135,
+          "rob": 29,
+          "pongs": 26416,
+          "kongs": 1093,
+          "earlyAdded": 122,
+          "earlyDark": 42,
+          "paidAll": 29,
+          "score": -452
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4949,
+          "flowers": 861,
+          "zha": 152,
+          "rob": 33,
+          "pongs": 26162,
+          "kongs": 1120,
+          "earlyAdded": 117,
+          "earlyDark": 38,
+          "paidAll": 31,
+          "score": 452
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "setup": 4
+        },
+        "name": "w6",
+        "start": 1750000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.2682,
+        -0.0311,
+        0.5675
+      ],
+      "points100": [
+        3.5455,
+        1.4302,
+        5.6607
+      ],
+      "flowers": 948,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1223,
+        "steps": 713927,
+        "winD": 14.75,
+        "winD2": 70.5625,
+        "scoreD": 195,
+        "scoreD2": 3529.5,
+        "control": {
+          "seats": 22000,
+          "wins": 4859,
+          "flowers": 885,
+          "zha": 117,
+          "rob": 31,
+          "pongs": 26186,
+          "kongs": 1120,
+          "earlyAdded": 133,
+          "earlyDark": 27,
+          "paidAll": 28,
+          "score": -390
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4918,
+          "flowers": 948,
+          "zha": 119,
+          "rob": 28,
+          "pongs": 26108,
+          "kongs": 1179,
+          "earlyAdded": 129,
+          "earlyDark": 27,
+          "paidAll": 26,
+          "score": 390
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "setup": 10
+        },
+        "name": "w7",
+        "start": 1760000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.0318,
+        -0.3129,
+        0.3766
+      ],
+      "points100": [
+        4.6909,
+        2.0998,
+        7.2821
+      ],
+      "flowers": 962,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1139,
+        "steps": 711360,
+        "winD": 1.75,
+        "winD2": 93.5625,
+        "scoreD": 258,
+        "scoreD2": 5298,
+        "control": {
+          "seats": 22000,
+          "wins": 4927,
+          "flowers": 848,
+          "zha": 145,
+          "rob": 40,
+          "pongs": 26211,
+          "kongs": 1103,
+          "earlyAdded": 128,
+          "earlyDark": 34,
+          "paidAll": 33,
+          "score": -516
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4934,
+          "flowers": 962,
+          "zha": 150,
+          "rob": 39,
+          "pongs": 26319,
+          "kongs": 1207,
+          "earlyAdded": 121,
+          "earlyDark": 31,
+          "paidAll": 25,
+          "score": 516
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "isolate": 2
+        },
+        "name": "w8",
+        "start": 1770000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        -0.3091,
+        -1.0665,
+        0.4484
+      ],
+      "points100": [
+        -1.7273,
+        -6.8925,
+        3.4379
+      ],
+      "flowers": 866,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1190,
+        "steps": 713488,
+        "winD": -17,
+        "winD2": 451.75,
+        "scoreD": -95,
+        "scoreD2": 21006,
+        "control": {
+          "seats": 22000,
+          "wins": 4939,
+          "flowers": 852,
+          "zha": 163,
+          "rob": 40,
+          "pongs": 26258,
+          "kongs": 1105,
+          "earlyAdded": 129,
+          "earlyDark": 27,
+          "paidAll": 34,
+          "score": 190
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4871,
+          "flowers": 866,
+          "zha": 141,
+          "rob": 26,
+          "pongs": 26195,
+          "kongs": 1126,
+          "earlyAdded": 143,
+          "earlyDark": 25,
+          "paidAll": 33,
+          "score": -190
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "isolate": 5
+        },
+        "name": "w9",
+        "start": 1780000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        -0.4182,
+        -1.224,
+        0.3877
+      ],
+      "points100": [
+        -0.9364,
+        -6.4277,
+        4.5549
+      ],
+      "flowers": 865,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1232,
+        "steps": 718113,
+        "winD": -23,
+        "winD2": 511.375,
+        "scoreD": -51.5,
+        "scoreD2": 23740.75,
+        "control": {
+          "seats": 22000,
+          "wins": 4930,
+          "flowers": 853,
+          "zha": 138,
+          "rob": 29,
+          "pongs": 26506,
+          "kongs": 1123,
+          "earlyAdded": 135,
+          "earlyDark": 33,
+          "paidAll": 27,
+          "score": 103
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4838,
+          "flowers": 865,
+          "zha": 148,
+          "rob": 26,
+          "pongs": 26155,
+          "kongs": 1115,
+          "earlyAdded": 140,
+          "earlyDark": 32,
+          "paidAll": 34,
+          "score": -103
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "low": 0.2
+        },
+        "name": "w10",
+        "start": 1790000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        0.0591,
+        -0.3203,
+        0.4385
+      ],
+      "points100": [
+        0.3636,
+        -2.3546,
+        3.0818
+      ],
+      "flowers": 847,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1255,
+        "steps": 716415,
+        "winD": 3.25,
+        "winD2": 113.3125,
+        "scoreD": 20,
+        "scoreD2": 5817,
+        "control": {
+          "seats": 22000,
+          "wins": 4866,
+          "flowers": 853,
+          "zha": 123,
+          "rob": 25,
+          "pongs": 26525,
+          "kongs": 1082,
+          "earlyAdded": 114,
+          "earlyDark": 37,
+          "paidAll": 44,
+          "score": -40
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4879,
+          "flowers": 847,
+          "zha": 128,
+          "rob": 31,
+          "pongs": 26520,
+          "kongs": 1077,
+          "earlyAdded": 123,
+          "earlyDark": 36,
+          "paidAll": 43,
+          "score": 40
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 35,
+          "look": 1
+        },
+        "name": "w11",
+        "start": 1800000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        -0.1409,
+        -0.2574,
+        -0.0245
+      ],
+      "points100": [
+        -0.5,
+        -1.2485,
+        0.2485
+      ],
+      "flowers": 911,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1181,
+        "steps": 719284,
+        "winD": -7.75,
+        "winD2": 10.6875,
+        "scoreD": -27.5,
+        "scoreD2": 441.25,
+        "control": {
+          "seats": 22000,
+          "wins": 4925,
+          "flowers": 905,
+          "zha": 118,
+          "rob": 23,
+          "pongs": 26552,
+          "kongs": 1141,
+          "earlyAdded": 121,
+          "earlyDark": 26,
+          "paidAll": 26,
+          "score": 55
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4894,
+          "flowers": 911,
+          "zha": 117,
+          "rob": 23,
+          "pongs": 26555,
+          "kongs": 1149,
+          "earlyAdded": 121,
+          "earlyDark": 27,
+          "paidAll": 26,
+          "score": -55
+        }
+      }
+    },
+    {
+      "round": 5,
+      "config": {
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1,
+          "call": 3
+        },
+        "name": "w12",
+        "start": 1810000,
+        "games": 11000
+      },
+      "games": 11000,
+      "winPP": [
+        -0.0364,
+        -0.1585,
+        0.0858
+      ],
+      "points100": [
+        -0.1636,
+        -0.9968,
+        0.6695
+      ],
+      "flowers": 896,
+      "data": {
+        "seeds": 5500,
+        "games": 11000,
+        "draws": 1120,
+        "steps": 712360,
+        "winD": -2,
+        "winD2": 11.75,
+        "scoreD": -9,
+        "scoreD2": 546.5,
+        "control": {
+          "seats": 22000,
+          "wins": 4944,
+          "flowers": 895,
+          "zha": 132,
+          "rob": 28,
+          "pongs": 26320,
+          "kongs": 1128,
+          "earlyAdded": 131,
+          "earlyDark": 28,
+          "paidAll": 32,
+          "score": 18
+        },
+        "variant": {
+          "seats": 22000,
+          "wins": 4936,
+          "flowers": 896,
+          "zha": 129,
+          "rob": 28,
+          "pongs": 26438,
+          "kongs": 1127,
+          "earlyAdded": 128,
+          "earlyDark": 28,
+          "paidAll": 32,
+          "score": -18
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x1",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0,
+          "setup": 4
+        },
+        "start": 2000000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.185,
+        -0.2693,
+        0.6393
+      ],
+      "points100": [
+        2.195,
+        -0.999,
+        5.389
+      ],
+      "flowers": 1712,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2122,
+        "steps": 1303725,
+        "winD": 18.5,
+        "winD2": 537.125,
+        "scoreD": 219.5,
+        "scoreD2": 26558.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8902,
+          "flowers": 1596,
+          "zha": 257,
+          "rob": 53,
+          "pongs": 48308,
+          "kongs": 2017,
+          "earlyAdded": 226,
+          "earlyDark": 44,
+          "paidAll": 57,
+          "score": -439
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8976,
+          "flowers": 1712,
+          "zha": 247,
+          "rob": 41,
+          "pongs": 48085,
+          "kongs": 2142,
+          "earlyAdded": 219,
+          "earlyDark": 46,
+          "paidAll": 68,
+          "score": 439
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x2",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0,
+          "setup": 6,
+          "pair": 3
+        },
+        "start": 2020000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.2075,
+        -0.2594,
+        0.6744
+      ],
+      "points100": [
+        4.63,
+        1.3639,
+        7.8961
+      ],
+      "flowers": 1767,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2129,
+        "steps": 1295268,
+        "winD": 20.75,
+        "winD2": 567.5625,
+        "scoreD": 463,
+        "scoreD2": 27786.5,
+        "control": {
+          "seats": 40000,
+          "wins": 8894,
+          "flowers": 1579,
+          "zha": 270,
+          "rob": 46,
+          "pongs": 48002,
+          "kongs": 2015,
+          "earlyAdded": 228,
+          "earlyDark": 58,
+          "paidAll": 54,
+          "score": -926
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8977,
+          "flowers": 1767,
+          "zha": 264,
+          "rob": 44,
+          "pongs": 48216,
+          "kongs": 2183,
+          "earlyAdded": 195,
+          "earlyDark": 59,
+          "paidAll": 56,
+          "score": 926
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x3",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0,
+          "quality": 0,
+          "setup": 4
+        },
+        "start": 2040000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.1525,
+        -0.3325,
+        0.6375
+      ],
+      "points100": [
+        4.46,
+        1.0617,
+        7.8583
+      ],
+      "flowers": 1767,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2153,
+        "steps": 1297233,
+        "winD": 15.25,
+        "winD2": 612.1875,
+        "scoreD": 446,
+        "scoreD2": 30078,
+        "control": {
+          "seats": 40000,
+          "wins": 8893,
+          "flowers": 1574,
+          "zha": 266,
+          "rob": 58,
+          "pongs": 48022,
+          "kongs": 2028,
+          "earlyAdded": 242,
+          "earlyDark": 39,
+          "paidAll": 64,
+          "score": -892
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8954,
+          "flowers": 1767,
+          "zha": 263,
+          "rob": 59,
+          "pongs": 48426,
+          "kongs": 2222,
+          "earlyAdded": 233,
+          "earlyDark": 48,
+          "paidAll": 69,
+          "score": 892
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x4",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0,
+          "setup": 6,
+          "smooth": 40
+        },
+        "start": 2060000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        -0.0675,
+        -0.5225,
+        0.3875
+      ],
+      "points100": [
+        1.355,
+        -1.8202,
+        4.5302
+      ],
+      "flowers": 1708,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2143,
+        "steps": 1301294,
+        "winD": -6.75,
+        "winD2": 538.8125,
+        "scoreD": 135.5,
+        "scoreD2": 26243.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8942,
+          "flowers": 1648,
+          "zha": 266,
+          "rob": 61,
+          "pongs": 48344,
+          "kongs": 2102,
+          "earlyAdded": 230,
+          "earlyDark": 64,
+          "paidAll": 66,
+          "score": -271
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8915,
+          "flowers": 1708,
+          "zha": 270,
+          "rob": 53,
+          "pongs": 48161,
+          "kongs": 2155,
+          "earlyAdded": 231,
+          "earlyDark": 51,
+          "paidAll": 50,
+          "score": 271
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x5",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0,
+          "setup": 4,
+          "low": 0.2
+        },
+        "start": 2080000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.32,
+        -0.1591,
+        0.7991
+      ],
+      "points100": [
+        3.065,
+        -0.2959,
+        6.4259
+      ],
+      "flowers": 1678,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2174,
+        "steps": 1298811,
+        "winD": 32,
+        "winD2": 597.625,
+        "scoreD": 306.5,
+        "scoreD2": 29409.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8849,
+          "flowers": 1561,
+          "zha": 250,
+          "rob": 74,
+          "pongs": 48074,
+          "kongs": 2020,
+          "earlyAdded": 223,
+          "earlyDark": 61,
+          "paidAll": 54,
+          "score": -613
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8977,
+          "flowers": 1678,
+          "zha": 262,
+          "rob": 50,
+          "pongs": 48162,
+          "kongs": 2122,
+          "earlyAdded": 213,
+          "earlyDark": 48,
+          "paidAll": 59,
+          "score": 613
+        }
+      }
+    },
+    {
+      "round": 6,
+      "config": {
+        "name": "x6",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 1
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 2100000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.51,
+        0.1182,
+        0.9018
+      ],
+      "points100": [
+        5.065,
+        2.2885,
+        7.8415
+      ],
+      "flowers": 1753,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2082,
+        "steps": 1303831,
+        "winD": 51,
+        "winD2": 399.875,
+        "scoreD": 506.5,
+        "scoreD2": 20091.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8857,
+          "flowers": 1586,
+          "zha": 270,
+          "rob": 50,
+          "pongs": 48012,
+          "kongs": 2018,
+          "earlyAdded": 214,
+          "earlyDark": 59,
+          "paidAll": 56,
+          "score": -1013
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 9061,
+          "flowers": 1753,
+          "zha": 267,
+          "rob": 46,
+          "pongs": 48348,
+          "kongs": 2173,
+          "earlyAdded": 198,
+          "earlyDark": 65,
+          "paidAll": 67,
+          "score": 1013
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "eager",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "eager": true
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3000000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        -0.71,
+        -1.0201,
+        -0.3999
+      ],
+      "points100": [
+        -4.0933,
+        -6.5975,
+        -1.5891
+      ],
+      "flowers": 2185,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3064,
+        "steps": 1937209,
+        "winD": -106.5,
+        "winD2": 564,
+        "scoreD": -614,
+        "scoreD2": 36751.5,
+        "control": {
+          "seats": 60000,
+          "wins": 13681,
+          "flowers": 859,
+          "zha": 480,
+          "rob": 133,
+          "pongs": 66356,
+          "kongs": 14906,
+          "earlyAdded": 5300,
+          "earlyDark": 1915,
+          "paidAll": 73,
+          "score": 1228
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13255,
+          "flowers": 2185,
+          "zha": 446,
+          "rob": 167,
+          "pongs": 72177,
+          "kongs": 3070,
+          "earlyAdded": 491,
+          "earlyDark": 100,
+          "paidAll": 58,
+          "score": -1228
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "fourth",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 0,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 0,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3025000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        0.525,
+        0.295,
+        0.755
+      ],
+      "points100": [
+        9.8533,
+        8.1032,
+        11.6035
+      ],
+      "flowers": 2543,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3137,
+        "steps": 1946880,
+        "winD": 78.75,
+        "winD2": 310.3125,
+        "scoreD": 1478,
+        "scoreD2": 18084,
+        "control": {
+          "seats": 60000,
+          "wins": 13274,
+          "flowers": 2007,
+          "zha": 371,
+          "rob": 95,
+          "pongs": 72565,
+          "kongs": 2711,
+          "earlyAdded": 368,
+          "earlyDark": 85,
+          "paidAll": 71,
+          "score": -2956
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13589,
+          "flowers": 2543,
+          "zha": 380,
+          "rob": 86,
+          "pongs": 72583,
+          "kongs": 3234,
+          "earlyAdded": 359,
+          "earlyDark": 84,
+          "paidAll": 61,
+          "score": 2956
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "look",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3050000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        0.4233,
+        0.1441,
+        0.7025
+      ],
+      "points100": [
+        1.6967,
+        -0.2807,
+        3.674
+      ],
+      "flowers": 2650,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3090,
+        "steps": 1951690,
+        "winD": 63.5,
+        "winD2": 456.75,
+        "scoreD": 254.5,
+        "scoreD2": 22902.75,
+        "control": {
+          "seats": 60000,
+          "wins": 13328,
+          "flowers": 2704,
+          "zha": 358,
+          "rob": 86,
+          "pongs": 73760,
+          "kongs": 3335,
+          "earlyAdded": 300,
+          "earlyDark": 95,
+          "paidAll": 106,
+          "score": -509
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13582,
+          "flowers": 2650,
+          "zha": 394,
+          "rob": 86,
+          "pongs": 73088,
+          "kongs": 3281,
+          "earlyAdded": 325,
+          "earlyDark": 84,
+          "paidAll": 113,
+          "score": 509
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "width",
+        "control": {
+          "cap": 65,
+          "scale": 1.6,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3075000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        1.7233,
+        1.2293,
+        2.2174
+      ],
+      "points100": [
+        8.1067,
+        4.6259,
+        11.5875
+      ],
+      "flowers": 2611,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3178,
+        "steps": 1955168,
+        "winD": 258.5,
+        "winD2": 1434,
+        "scoreD": 1216,
+        "scoreD2": 71056.5,
+        "control": {
+          "seats": 60000,
+          "wins": 12894,
+          "flowers": 2547,
+          "zha": 428,
+          "rob": 74,
+          "pongs": 71980,
+          "kongs": 3208,
+          "earlyAdded": 335,
+          "earlyDark": 70,
+          "paidAll": 92,
+          "score": -2432
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13928,
+          "flowers": 2611,
+          "zha": 403,
+          "rob": 104,
+          "pongs": 72520,
+          "kongs": 3246,
+          "earlyAdded": 306,
+          "earlyDark": 82,
+          "paidAll": 91,
+          "score": 2432
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "pairs",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 0
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3100000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        0.9733,
+        0.6152,
+        1.3314
+      ],
+      "points100": [
+        5.5467,
+        3.052,
+        8.0413
+      ],
+      "flowers": 2581,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3166,
+        "steps": 1946387,
+        "winD": 146,
+        "winD2": 752.375,
+        "scoreD": 832,
+        "scoreD2": 36493,
+        "control": {
+          "seats": 60000,
+          "wins": 13125,
+          "flowers": 2497,
+          "zha": 396,
+          "rob": 77,
+          "pongs": 68399,
+          "kongs": 3090,
+          "earlyAdded": 299,
+          "earlyDark": 61,
+          "paidAll": 81,
+          "score": -1664
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13709,
+          "flowers": 2581,
+          "zha": 413,
+          "rob": 74,
+          "pongs": 71926,
+          "kongs": 3165,
+          "earlyAdded": 303,
+          "earlyDark": 65,
+          "paidAll": 89,
+          "score": 1664
+        }
+      }
+    },
+    {
+      "round": 7,
+      "config": {
+        "name": "overpairs",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 7
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "start": 3125000,
+        "games": 30000
+      },
+      "games": 30000,
+      "winPP": [
+        0.0917,
+        -0.2308,
+        0.4142
+      ],
+      "points100": [
+        0.7333,
+        -1.5424,
+        3.009
+      ],
+      "flowers": 2589,
+      "data": {
+        "seeds": 15000,
+        "games": 30000,
+        "draws": 3055,
+        "steps": 1946097,
+        "winD": 13.75,
+        "winD2": 609.1875,
+        "scoreD": 110,
+        "scoreD2": 30331,
+        "control": {
+          "seats": 60000,
+          "wins": 13445,
+          "flowers": 2608,
+          "zha": 411,
+          "rob": 88,
+          "pongs": 74151,
+          "kongs": 3248,
+          "earlyAdded": 298,
+          "earlyDark": 72,
+          "paidAll": 85,
+          "score": -220
+        },
+        "variant": {
+          "seats": 60000,
+          "wins": 13500,
+          "flowers": 2589,
+          "zha": 416,
+          "rob": 94,
+          "pongs": 72787,
+          "kongs": 3220,
+          "earlyAdded": 319,
+          "earlyDark": 64,
+          "paidAll": 77,
+          "score": 220
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y1",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "kind": "暗杠"
+        },
+        "start": 3500000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.2525,
+        0.0909,
+        0.4141
+      ],
+      "points100": [
+        1.695,
+        0.1012,
+        3.2888
+      ],
+      "flowers": 1637,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2015,
+        "steps": 1297765,
+        "winD": 25.25,
+        "winD2": 68.0625,
+        "scoreD": 169.5,
+        "scoreD2": 6614.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8942,
+          "flowers": 1732,
+          "zha": 295,
+          "rob": 38,
+          "pongs": 48276,
+          "kongs": 2156,
+          "earlyAdded": 213,
+          "earlyDark": 53,
+          "paidAll": 76,
+          "score": -339
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 9043,
+          "flowers": 1637,
+          "zha": 297,
+          "rob": 38,
+          "pongs": 48260,
+          "kongs": 3013,
+          "earlyAdded": 202,
+          "earlyDark": 1020,
+          "paidAll": 84,
+          "score": 339
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y2",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "safeOnly": true
+        },
+        "start": 3520000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.6575,
+        0.309,
+        1.006
+      ],
+      "points100": [
+        5.35,
+        2.3393,
+        8.3607
+      ],
+      "flowers": 1190,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2085,
+        "steps": 1296921,
+        "winD": 65.75,
+        "winD2": 316.5625,
+        "scoreD": 535,
+        "scoreD2": 23621.5,
+        "control": {
+          "seats": 40000,
+          "wins": 8826,
+          "flowers": 1664,
+          "zha": 294,
+          "rob": 40,
+          "pongs": 48174,
+          "kongs": 2180,
+          "earlyAdded": 283,
+          "earlyDark": 63,
+          "paidAll": 59,
+          "score": -1070
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 9089,
+          "flowers": 1190,
+          "zha": 300,
+          "rob": 57,
+          "pongs": 45314,
+          "kongs": 7620,
+          "earlyAdded": 1821,
+          "earlyDark": 1043,
+          "paidAll": 68,
+          "score": 1070
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y3",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1
+        },
+        "start": 3540000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.7425,
+        0.3751,
+        1.1099
+      ],
+      "points100": [
+        6.685,
+        3.6142,
+        9.7558
+      ],
+      "flowers": 1075,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2105,
+        "steps": 1299494,
+        "winD": 74.25,
+        "winD2": 351.9375,
+        "scoreD": 668.5,
+        "scoreD2": 24588.75,
+        "control": {
+          "seats": 40000,
+          "wins": 8799,
+          "flowers": 1559,
+          "zha": 268,
+          "rob": 94,
+          "pongs": 48516,
+          "kongs": 2079,
+          "earlyAdded": 298,
+          "earlyDark": 64,
+          "paidAll": 40,
+          "score": -1337
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 9096,
+          "flowers": 1075,
+          "zha": 275,
+          "rob": 77,
+          "pongs": 45566,
+          "kongs": 8556,
+          "earlyAdded": 2821,
+          "earlyDark": 1083,
+          "paidAll": 58,
+          "score": 1337
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y4",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 2,
+          "safeOnly": true
+        },
+        "start": 3560000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.07,
+        -0.1313,
+        0.2713
+      ],
+      "points100": [
+        0.345,
+        -1.3459,
+        2.0359
+      ],
+      "flowers": 1560,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2074,
+        "steps": 1298278,
+        "winD": 7,
+        "winD2": 105.5,
+        "scoreD": 34.5,
+        "scoreD2": 7441.75,
+        "control": {
+          "seats": 40000,
+          "wins": 8949,
+          "flowers": 1698,
+          "zha": 263,
+          "rob": 50,
+          "pongs": 48347,
+          "kongs": 2095,
+          "earlyAdded": 200,
+          "earlyDark": 53,
+          "paidAll": 55,
+          "score": -69
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8977,
+          "flowers": 1560,
+          "zha": 264,
+          "rob": 45,
+          "pongs": 47762,
+          "kongs": 3684,
+          "earlyAdded": 684,
+          "earlyDark": 437,
+          "paidAll": 51,
+          "score": 69
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y5",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 2
+        },
+        "start": 3580000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        -0.0625,
+        -0.2789,
+        0.1539
+      ],
+      "points100": [
+        -1.385,
+        -3.1827,
+        0.4127
+      ],
+      "flowers": 1527,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2103,
+        "steps": 1301134,
+        "winD": -6.25,
+        "winD2": 121.9375,
+        "scoreD": -138.5,
+        "scoreD2": 8413.25,
+        "control": {
+          "seats": 40000,
+          "wins": 8961,
+          "flowers": 1714,
+          "zha": 268,
+          "rob": 66,
+          "pongs": 48197,
+          "kongs": 2155,
+          "earlyAdded": 232,
+          "earlyDark": 46,
+          "paidAll": 68,
+          "score": 277
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 8936,
+          "flowers": 1527,
+          "zha": 277,
+          "rob": 59,
+          "pongs": 47489,
+          "kongs": 3863,
+          "earlyAdded": 901,
+          "earlyDark": 398,
+          "paidAll": 63,
+          "score": -277
+        }
+      }
+    },
+    {
+      "round": 8,
+      "config": {
+        "name": "y6",
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5
+        },
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "kind": "补杠"
+        },
+        "start": 3600000,
+        "games": 20000
+      },
+      "games": 20000,
+      "winPP": [
+        0.3675,
+        0.04,
+        0.695
+      ],
+      "points100": [
+        1.11,
+        -1.6315,
+        3.8515
+      ],
+      "flowers": 1187,
+      "data": {
+        "seeds": 10000,
+        "games": 20000,
+        "draws": 2053,
+        "steps": 1295039,
+        "winD": 36.75,
+        "winD2": 279.3125,
+        "scoreD": 111,
+        "scoreD2": 19563.5,
+        "control": {
+          "seats": 40000,
+          "wins": 8900,
+          "flowers": 1646,
+          "zha": 283,
+          "rob": 168,
+          "pongs": 48152,
+          "kongs": 2128,
+          "earlyAdded": 266,
+          "earlyDark": 56,
+          "paidAll": 64,
+          "score": -222
+        },
+        "variant": {
+          "seats": 40000,
+          "wins": 9047,
+          "flowers": 1187,
+          "zha": 287,
+          "rob": 124,
+          "pongs": 48070,
+          "kongs": 6934,
+          "earlyAdded": 5544,
+          "earlyDark": 52,
+          "paidAll": 49,
+          "score": 222
+        }
+      }
+    },
+    {
+      "round": 9,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "safeOnly": true
+        },
+        "name": "paired",
+        "games": 100000,
+        "start": 5000000
+      },
+      "games": 100000,
+      "winPP": [
+        2.6415,
+        2.3685,
+        2.9145
+      ],
+      "points100": [
+        22.814,
+        20.9491,
+        24.6789
+      ],
+      "flowers": 5959,
+      "data": {
+        "seeds": 50000,
+        "games": 100000,
+        "draws": 11715,
+        "steps": 6578934,
+        "winD": 1320.75,
+        "winD2": 4885.1875,
+        "scoreD": 11407,
+        "scoreD2": 228916,
+        "control": {
+          "seats": 200000,
+          "wins": 41501,
+          "flowers": 6313,
+          "zha": 1406,
+          "rob": 235,
+          "pongs": 242601,
+          "kongs": 9006,
+          "earlyAdded": 1492,
+          "earlyDark": 350,
+          "paidAll": 246,
+          "score": -22814
+        },
+        "variant": {
+          "seats": 200000,
+          "wins": 46784,
+          "flowers": 5959,
+          "zha": 1462,
+          "rob": 284,
+          "pongs": 228177,
+          "kongs": 39056,
+          "earlyAdded": 8905,
+          "earlyDark": 5405,
+          "paidAll": 196,
+          "score": 22814
+        }
+      }
+    },
+    {
+      "round": 9,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "safeOnly": true
+        },
+        "name": "solo",
+        "games": 100000,
+        "solo": true,
+        "start": 6000000
+      },
+      "games": 100000,
+      "winPP": [
+        2.8477,
+        2.5453,
+        3.15
+      ],
+      "points100": [
+        24.3853,
+        22.2258,
+        26.5449
+      ],
+      "flowers": 3214,
+      "data": {
+        "seeds": 25000,
+        "games": 100000,
+        "draws": 12211,
+        "steps": 6621642,
+        "winD": 711.9166666666667,
+        "winD2": 1507.4930555555543,
+        "scoreD": 6096.33333333333,
+        "scoreD2": 77359.22222222228,
+        "control": {
+          "seats": 300000,
+          "wins": 63706,
+          "flowers": 9911,
+          "zha": 2126,
+          "rob": 386,
+          "pongs": 365103,
+          "kongs": 13696,
+          "earlyAdded": 2038,
+          "earlyDark": 519,
+          "paidAll": 328,
+          "score": -18289
+        },
+        "variant": {
+          "seats": 100000,
+          "wins": 24083,
+          "flowers": 3214,
+          "zha": 691,
+          "rob": 145,
+          "pongs": 114313,
+          "kongs": 19826,
+          "earlyAdded": 4520,
+          "earlyDark": 2693,
+          "paidAll": 85,
+          "score": 18289
+        }
+      }
+    },
+    {
+      "round": 9,
+      "config": {
+        "variant": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "safeOnly": true
+        },
+        "control": {
+          "cap": 95,
+          "scale": 1,
+          "future": 18,
+          "look": 0.65,
+          "quality": 0.4,
+          "setup": 4,
+          "pair": 2.5,
+          "release": 1,
+          "safeOnly": true,
+          "eager": true
+        },
+        "name": "vsEager",
+        "games": 40000,
+        "start": 7000000
+      },
+      "games": 40000,
+      "winPP": [
+        -0.2125,
+        -0.3743,
+        -0.0507
+      ],
+      "points100": [
+        1.34,
+        -0.1117,
+        2.7917
+      ],
+      "flowers": 2002,
+      "data": {
+        "seeds": 20000,
+        "games": 40000,
+        "draws": 4314,
+        "steps": 2600426,
+        "winD": -42.5,
+        "winD2": 272.75,
+        "scoreD": 268,
+        "scoreD2": 21945.5,
+        "control": {
+          "seats": 80000,
+          "wins": 17928,
+          "flowers": 1115,
+          "zha": 676,
+          "rob": 149,
+          "pongs": 88959,
+          "kongs": 20102,
+          "earlyAdded": 7157,
+          "earlyDark": 2562,
+          "paidAll": 96,
+          "score": -536
+        },
+        "variant": {
+          "seats": 80000,
+          "wins": 17758,
+          "flowers": 2002,
+          "zha": 668,
+          "rob": 210,
+          "pongs": 91204,
+          "kongs": 15434,
+          "earlyAdded": 3970,
+          "earlyDark": 2102,
+          "paidAll": 93,
+          "score": 536
+        }
+      }
+    }
+  ]
+}
