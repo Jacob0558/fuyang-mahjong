@@ -1,6 +1,7 @@
 const test=require('node:test')
 const A=require('node:assert/strict')
 const G=require('../miniprogram/game')
+const {flowerPlan,weights,dualModel}=require('../miniprogram/strategy')
 function fixture(hand,tail=4,left=65){
   const g=G.start(null,()=>.4)
   for(const p of g.players)p.hand=[]
@@ -81,7 +82,7 @@ function pressure(g){
 }
 test('中盘拿不到白板，三家已碰时可主动换杠后，早盘和残局仍保留',()=>{
   for(const left of [70,36,10]){
-    const g=pressure(fixture([28,28,28,28,2,3,10,15,18,24,26],33,left))
+    const g=pressure(fixture([28,28,28,28,2,6,9,15,18,23,27],33,left))
     A.equal(predict(g).kind,left===36?'暗杠':'出牌')
     G.bot(g)
     A.equal(g.tail,left===36?9:33)
@@ -93,7 +94,7 @@ test('中盘若能靠现有杠后做牌，同样的碰牌压力下不轻易换�
 })
 test('中盘换杠后时，能被抢的六万补杠比二万、红中补杠更谨慎',()=>{
   for(const tile of [5,1,31]){
-    const g=fixture([tile,2,3,10,15,18,24,26],33,36)
+    const g=fixture([tile,2,6,9,15,18,23,27],33,36)
     g.players[0].melds=[{kind:'碰',tile,from:2},{kind:'碰',tile:12,from:3}]
     g.players[1].melds=[{kind:'碰',tile:28,from:0}]
     const a=predict(g)
@@ -110,4 +111,75 @@ test('只用本家视图判断，改变墙底和对手的暗牌不能改变动�
   g.players[1].hand=[2,3,4,5,6,7,0,0,1,1]
   g.players[2].hand=[33,33,8,8,2,3,4,17,18,19]
   A.deepEqual(predict(g),a)
+})
+test('中盘即使三家已碰，二向听的南风暗杠和补杠也继续留',()=>{
+  for(const dark of [true,false]){
+    const g=pressure(fixture([28,2,3,10,15,18,24,26],33,36))
+    if(dark)g.players[0].hand.unshift(28,28,28)
+    else g.players[0].melds.push({kind:'碰',tile:28,from:1})
+    const a=predict(g)
+    A.equal(a.kind,'出牌')
+    A.notEqual(a.tile,28)
+  }
+})
+test('唯一的白板杠后，另三张全被碰走，已无法成将，可以换掉',()=>{
+  const g=fixture([28,28,28,28,2,3,10,15,18,24,26],33,36)
+  g.players[2].melds=[{kind:'碰',tile:33,from:3}]
+  A.deepEqual(predict(g),{kind:'暗杠',tile:28})
+})
+function double(a,b,rest,tail){
+  const g=fixture([a,b,...rest],tail,36)
+  g.players[0].melds=[{kind:'碰',tile:a,from:1},{kind:'碰',tile:b,from:3}]
+  return g
+}
+test('双杠只有一个杠后，同一张进张可走两条路线也只算一次',()=>{
+  const g=double(7,4,[9,10,11,2,6,6],2)
+  g.players[2].river=[5,8,8]
+  const v=G.view(g,0),unseen=Array.from({length:34},(_,t)=>G.visible(v,t).remaining)
+  const p=g.players[0],f=flowerPlan(p.hand.slice(0,-1),p.melds,g.tail,unseen,G.normal)
+  A.deepEqual(f.routes.map(r=>r.moves),[[5],[5,8]])
+  A.equal(f.live,5)
+  A.equal(f.payout,15)
+  A.equal(p.hand.length,8)
+  A.equal(g.tail,2)
+})
+test('双杠模型参与出牌，同为四张活听时，留住另一条有进张的路线',()=>{
+  const g=double(6,8,[9,10,11,2,4,0],0)
+  const view=G.view(g,0)
+  const without=G.decide(view,{...weights,dualModel:dualModel.map(()=>0)})
+  A.equal(without.tile,8)
+  A.deepEqual(predict(g),{kind:'出牌',tile:2})
+  nextDraw(g,5)
+  assertFlower(g,'补杠',8,3)
+})
+test('双暗杠各自占一个面子，不能把两个第四张同时当成南风',()=>{
+  const cards=[1,1,1,1,3,3,3,3,9,10,11,28,33]
+  const unseen=Array.from({length:34},(_,t)=>4-cards.filter(x=>x===t).length-Number(t===28))
+  const f=flowerPlan(cards,[],28,unseen,G.normal)
+  A.equal(f.routes.length,2)
+  for(const r of f.routes){
+    A.equal(r.after.open,1)
+    A.equal(r.after.hand.filter(t=>t===28).length,2)
+    A.equal(r.after.hand.filter(t=>t===(r.k.tile===1?3:1)).length,4)
+  }
+})
+test('同一手双补杠打掉一万后，摸七万开四万，摸五万开八万',()=>{
+  for(const [draw,k] of [[6,3],[4,7]]){
+    const g=double(3,7,[9,10,11,5,0,4],4)
+    A.deepEqual(predict(g),{kind:'出牌',tile:0})
+    nextDraw(g,draw)
+    assertFlower(g,'补杠',k,3)
+  }
+})
+test('虚拟将牌可以等字牌，摸到南风再暗杠、补杠，不能提前取走杠后',()=>{
+  for(const dark of [false,true]){
+    const g=pressure(fixture([1,2,9,10,11,28,32,33],0,36))
+    g.players[1].river=[33,33]
+    if(dark)g.players[0].hand.unshift(32,32,32)
+    else g.players[0].melds.push({kind:'碰',tile:32,from:1})
+    A.deepEqual(predict(g),{kind:'出牌',tile:33})
+    nextDraw(g,28)
+    A.equal(g.tail,0)
+    assertFlower(g,dark?'暗杠':'补杠',32,dark?4:3)
+  }
 })
