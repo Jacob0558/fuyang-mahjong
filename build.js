@@ -2,7 +2,7 @@
 const fs=require('node:fs')
 const path=require('node:path')
 const read=(file,encoding='utf8')=>fs.readFileSync(path.join(__dirname,'miniprogram',file),encoding)
-const modules=['game','paint','music','sounds','motion','ui'].map(id=>"mods['./"+id+"']=(function(){const module={};\n"+read(id+'.js')+"\nreturn module.exports})()").join(';\n')
+const modules=['strategy','game','paint','music','sounds','motion','ui'].map(id=>"mods['./"+id+"']=(function(){const module={};\n"+read(id+'.js')+"\nreturn module.exports})()").join(';\n')
 const voicePack=Array.from({length:40},(_,i)=>read('assets/voice/'+i+'.mp3','base64'))
 const fxPack=Object.fromEntries(['select','discard','pong','kong','win'].map(id=>[id,read('assets/'+id+'.wav','base64')]))
 const html=`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>阜阳麻将</title><link rel="icon" href="data:,">

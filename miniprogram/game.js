@@ -317,7 +317,7 @@ function view(g,me) {
     tail:g.tail,opening:g.zha!==null,actions:choices(g,me),
     pending:g.pending?{from:g.pending.from,tile:g.pending.tile,rob:g.pending.rob}:null}
 }
-// 电脑仅从本家手牌评估，优先保留可自摸的听口，其次保留搭子。
+// 保留原有的手牌提示算法，离线对战时也用它复现旧版电脑。
 function discard(hand,melds,tail) {
   const c=counts(hand)
   let best=-Infinity, result
@@ -333,11 +333,9 @@ function discard(hand,melds,tail) {
   }
   return result
 }
-function bot(g) {
-  const s=actor(g),p=g.players[s],a=choices(g,s)[0]
-  if(a.kind==='出牌') a.tile=discard(p.hand,p.melds,g.tail)
-  if(a.kind==='碰'&&a.tile===g.tail) return act(g,s,{kind:'过'})
-  if(a.kind==='碰' && waits(p.hand,p.melds).length) return act(g,s,{kind:'过'})
-  act(g,s,a)
+const decide=require('./strategy').createStrategy({complete,normal,visible})
+function bot(g,weights) {
+  const s=actor(g)
+  act(g,s,decide(view(g,s),weights))
 }
-module.exports={visible,waitInfo,botDelay,name,winds,normal,complete,canWin,waits,start,act,actor,view,bot,choices,discard,settle}
+module.exports={visible,waitInfo,botDelay,name,winds,normal,complete,canWin,waits,start,act,actor,view,bot,choices,discard,settle,decide}
