@@ -4,6 +4,7 @@ const crypto=require('node:crypto')
 const fs=require('node:fs')
 const path=require('node:path')
 const game=require('../miniprogram/game')
+const {createLearner,defaultFile}=require('./learning')
 const now=()=>Date.now()
 const TTL=2*60*60*1000
 const fail=msg=>{throw Error(msg)}
@@ -17,9 +18,10 @@ function clean(value,nick=false){
 const newSeat=(id,name)=>({id,name:name?clean(name,true):'',token:crypto.randomBytes(24).toString('hex'),last:now(),ready:false})
 const online=p=>!!p && (p.bot||now()-p.last<30000)
 const human=p=>p&&!p.bot
-const operations=['chat','rename','create','join','sync','leave','seat','accept','cancel','fill','clear','start','act','ready','reseat']
+const operations=['chat','rename','create','join','sync','leave','seat','accept','cancel','fill','clear','start','act','ready','reseat','learn']
 function random(){return crypto.randomInt(0,0x100000000)/0x100000000}
-function roomService(delay,notify) {
+const allowsLearning=r=>r.seats.every(p=>!human(p)||p.allowed!==false)
+function roomService(delay,notify,learner) {
   const rooms=new Map()
   function drop(r) {
     clearTimeout(r.timer)
@@ -39,6 +41,15 @@ function roomService(delay,notify) {
       })
     }
   }
+  // 统一经过规则引擎。仅在操作通过校验后统计，断线重发和同步不会多算。
+  function play(r,s,action) {
+    const g=r.g,left=g.wall.length,tail=g.tail
+    game.act(g,s,action)
+    if(r.learning){
+      r.trainer.observe(s,action,left,tail)
+      if(g.end)r.trainer.finish()
+    }
+  }
   // 每一手只安排一个定时器。轮到真人出牌、碰杠、抢胡或选择过时暂停。
   function schedule(r) {
     const g=r.g
@@ -46,7 +57,9 @@ function roomService(delay,notify) {
     const version=g.version
     r.timer=setTimeout(()=>{
       if(!rooms.has(r.code)||r.g!==g||g.version!==version||g.end) return
-      game.bot(g)
+      const seat=game.actor(g)
+      const view=game.view(g,seat)
+      play(r,seat,game.decide(view,r.learning?r.trainer.policy(seat,view.left):undefined))
       notify(r.code)
       schedule(r)
     },delay==null?game.botDelay(g):delay)
@@ -55,6 +68,8 @@ function roomService(delay,notify) {
   function deal(r,prev) {
     r.seats.forEach(p=>p.ready=!!p.bot)
     r.g=game.start(prev,random)
+    r.learning=allowsLearning(r)
+    if(r.learning)r.trainer.begin(r.seats.map(p=>human(p)?p:null))
     r.previous=null
     r.rev++
     schedule(r)
@@ -79,6 +94,7 @@ function roomService(delay,notify) {
       do {id=String(crypto.randomInt(100000,1000000))} while(rooms.has(id))
       who={...newSeat(1,req.name),host:true}
       r={code:id,social:0,chat:[],seats:[who,null,null,null],rev:1,g:null,swap:null,previous:null}
+      r.trainer=learner.table()
       rooms.set(id,r)
     } else {
       if(!r) fail('房间不存在或已解散')
@@ -100,7 +116,13 @@ function roomService(delay,notify) {
         return {left:true}
       }
       // 聊天和昵称独立于座位、换座请求及出牌版本。
-      if(op==='chat'||op==='rename'){
+      if(op==='learn'){
+        if(r.g&&!r.g.end)fail('请在本局结束后调整学习设置')
+        if(rev!==r.rev||r.swap)fail('座位已变化，请稍后重试')
+        if(typeof action?.enabled!=='boolean')fail('学习设置无效')
+        who.allowed=action.enabled
+        r.rev++
+      }else if(op==='chat'||op==='rename'){
         const text=clean(action?.text,op==='rename')
         if(now()-(who.posted||0)<350)fail('发送太快，请稍等')
         who.posted=now()
@@ -114,7 +136,7 @@ function roomService(delay,notify) {
         const g=r.g
         if(!g||g.version!==version) fail('牌局已更新')
         if(op==='act') {
-          game.act(g,s,action)
+          play(r,s,action)
           schedule(r)
         } else {
           if(!g.end) fail('本局尚未结束')
@@ -166,6 +188,7 @@ function roomService(delay,notify) {
     if(!peek)r.last=who.last=now()
     const me=r.seats.indexOf(who)
     return {code:r.code,token:who.token,me,rev:r.rev,social:r.social,
+      learning:{enabled:allowsLearning(r),allowed:who.allowed!==false,table:r.trainer.rounds,...learner.stats()},
       chat:req.seen===r.social?undefined:r.chat,swap:r.swap,reseating:!!r.previous,
       nextDealer:r.previous?r.previous.end.next:0,
       seats:r.seats.map(p=>p?{id:p.id,name:p.name,host:!!p.host,bot:!!p.bot,online:online(p),ready:p.ready}:null),
@@ -199,8 +222,8 @@ if(location.protocol==='https:'&&'serviceWorker' in navigator){
 const liteTag='W/"'+crypto.createHash('sha256').update(lite).digest('hex')+'"'
 const liteZip=gzipSync(lite,{level:9})
 const {live,stamp}=require('./live')
-function createServer({prefix='',botDelay=null}={}) {
-  const svc=roomService(botDelay,code=>channel.signal(code))
+function createServer({prefix='',botDelay=null,learningFile=null}={}) {
+  const svc=roomService(botDelay,code=>channel.signal(code),createLearner(learningFile))
   const limits=new Map()
   const timer=setInterval(()=>{svc.cleanup();limits.clear()},30000)
   timer.unref()
@@ -279,6 +302,6 @@ function createServer({prefix='',botDelay=null}={}) {
 }
 if(require.main===module) {
   const port=Number(process.env.PORT||8787)
-  createServer().listen(port,process.env.HOST||'127.0.0.1',()=>console.log('阜阳麻将 http://'+(process.env.HOST||'127.0.0.1')+':'+port))
+  createServer({learningFile:defaultFile}).listen(port,process.env.HOST||'127.0.0.1',()=>console.log('阜阳麻将 http://'+(process.env.HOST||'127.0.0.1')+':'+port))
 }
 module.exports={createServer}

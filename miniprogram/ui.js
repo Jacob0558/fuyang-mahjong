@@ -79,6 +79,36 @@ function createUI(env) {
       txt(unread>9?'9+':unread,x+91,y+4,13,cream,true)
     }
   }
+  function learningButton(x,y){
+    if(!room?.learning)return
+    button(room.learning.enabled?'人机学习 · 开':'人机学习 · 关',x,y,116,36,()=>popup('learning'),false,16)
+  }
+  function learningPanel(){
+    const {enabled,allowed,rounds,samples,table,storage}=room.learning
+    const playing=v&&!v.end
+    frame('人机学习',167,28,626,394)
+    const status=enabled?'本桌已开启 · 每局结算后更新':allowed?'本桌已暂停 · 你已允许，其他人尚未开启':'你已关闭学习 · 本桌使用固定打法'
+    txt(status,480,102,18,gold,true)
+    const stats=[['本桌已学',table+' 局'],['全服已学',rounds+' 局'],['全服真人出牌',samples+' 张']]
+    stats.forEach(([label,value],i)=>{
+      const x=300+180*i
+      box(x-85,127,170,74,12,'#0a3735','#487869')
+      txt(value,x,151,21,gold,true,'center','sans-serif',150)
+      txt(label,x,181,15)
+    })
+    txt('电脑只学习真人公开出牌和碰杠的习惯。',480,230,17)
+    txt('跨桌只保留匿名统计，不保存昵称、聊天和手牌。',480,257,17)
+    txt('任何人关闭学习，全桌电脑都会改用固定打法。',480,284,17)
+    if(storage==='error')txt('保存异常，重启服务后可能丢失进度',480,315,15,'#ffba99')
+    else if(storage==='memory')txt('统计仅保留在内存中，重启服务后清空',480,315,15,gold)
+    if(playing){
+      button('返回牌桌',392,350,176,43,()=>popup(''),true)
+      txt('结算后可调整',658,372,15)
+    }else{
+      button('返回',296,350,170,43,()=>popup(''))
+      button(allowed?'关闭学习':'允许学习',494,350,170,43,()=>send('learn',{enabled:!allowed}),!allowed)
+    }
+  }
   let noReplay=false,optimistic=null,origin=null
   function display(next){
     const old=v
@@ -98,6 +128,7 @@ function createUI(env) {
     audio.music.update(v,fast&&!!local)
   }
   function receive(out){
+    if(modal==='learning'&&(!out.learning||out.state&&!out.state.end&&out.state.round!==v?.round))modal=''
     const last=messages.length?messages[messages.length-1].id:0
     if(out.chat){
       messages=out.chat
@@ -190,6 +221,7 @@ function createUI(env) {
     const host=seats[me].host,full=seats.every(Boolean)
     frame('好友房   '+code,86,23,788,404,false)
     chatButton(750,42)
+    learningButton(222,42)
     if(env.panel)button('改昵称',114,42,96,36,()=>openPanel('rename'),false,16)
     txt('摸牌顺序   东 → 南 → 西 → 北   ·   '+winds[nextDealer]+'家坐庄',480,95,17,cream)
     seats.forEach((p,i)=>{
@@ -380,6 +412,7 @@ function createUI(env) {
     txt('余 '+g.left+' 张',480,151,19,gold,true)
     txt(pendingAct?'提交中':g.end?'已结束':g.opening?'待确认':g.pending?(g.pending.rob?'抢杠':'待响应'):winds[g.turn]+'家出牌',480,176,15)
     chatButton(815,226)
+    if(!g.end)learningButton(33,226)
     if(local) button(fast?'恢复原速':'加速',802,229,95,34,()=>{fast=!fast;audio.music.update(v,fast);render();schedule()},false,15)
     const a=g.actions,p=g.players[g.me],can=a.some(x=>x.kind==='出牌')
     const w=63,mw=38
@@ -429,6 +462,7 @@ function createUI(env) {
     const e=g.end
     frame(e.winner===null?'荒庄':(e.winner===g.me?'你':winds[e.winner]+'家')+' · '+e.kind+'  '+name(e.tile),130,17,700,409,false)
     chatButton(698,32)
+    learningButton(160,32)
     txt(e.detail,480,86,Math.min(17,645/e.detail.length))
     txt('本局',686,115,14,gold);txt('累计',758,115,14,gold)
     g.players.forEach((p,i)=>{
@@ -466,6 +500,7 @@ function createUI(env) {
       v.log.slice(0,10).forEach((line,i)=>txt(line,480,102+i*31,17,i?cream:gold))
     }
     if(modal==='join') joinPanel()
+    if(modal==='learning') learningPanel()
     if(modal==='server') {
       frame('开启好友联机',218,93,524,259)
       txt('当前是离线试玩版，可直接进行单机练习。',480,182,17)

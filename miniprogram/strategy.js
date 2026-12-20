@@ -203,10 +203,14 @@ function createStrategy({complete,normal,visible}){
     // 普通自摸只算四至九的数牌。
     // 一向听时，先摸 t 再打 x，最后能自摸的 u 也一定属于原手的进张。
     // 同一个 t 只能打一张 x，按最佳听口计数。碰牌要先固定刻子。
+    // 联机服务仅传入收缩过的匿名修正。离线版和固定策略继续走原始计算。
+    const style=w.style
+    const bucket=t=>t===tail?10:t>=27?9:t%9
     function pairValue(t){
       if(!w.learn)return w.pair
       const i=Math.min(3,Math.floor(left/21))*20+(unseen[t]-1)*10+(t<27?t%9:9)
-      return w.pair*(1+w.learn*(offers[i]/2.5-1))
+      const original=w.pair*(1+w.learn*(offers[i]/2.5-1))
+      return style?original*style.pairs[bucket(t)]:original
     }
     function twoDraw(cards,open,suits,moves){
       let total=0
@@ -351,6 +355,7 @@ function createStrategy({complete,normal,visible}){
         if(unseen[t]>=2){
           danger+=(w.block||0)*(unseen[t]===3?3:1)
           if(left<=14&&!rivers.has(t))danger+=(w.full||0)*(unseen[t]===3?3:1)
+          if(style)danger+=style.danger[bucket(t)]*(unseen[t]===3?1:.4)*(left<=14&&!rivers.has(t)?2:1)
         }
         if(w.hold&&t===tail&&unseen[t])danger+=w.hold
         if(w.early&&plan.regular.d>=2&&normal(t))danger+=w.early

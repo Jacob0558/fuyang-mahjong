@@ -69,7 +69,7 @@ function run({id,secret}){
   const value=random(22)
   proofs.set(probe,value)
   const challenge=challengeServer(proofs)
-  const game=createServer({prefix:'/'+key})
+  const game=createServer({prefix:'/'+key,learningFile:require('./learning').defaultFile})
   let bundle=loadSecret('tls'),tunnel,closed=false,attempts=0,nextCert=0,verified=false
   if(bundle&&!new crypto.X509Certificate(bundle.cert).checkHost(host))bundle=null
   const monitor=health()
